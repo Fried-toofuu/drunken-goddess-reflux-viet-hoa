@@ -1,0 +1,3438 @@
+
+======================================================================
+[System] Hệ thống
+======================================================================
+• SYS_STARTUP_000
+  Giao ước đã lập.
+• SYS_STARTUP_010
+  Chào mừng đến Địa Ngục.
+• SYS_NEWGAME_000
+  Hỡi ai bước vào đây, hãy trút bỏ mọi tuyệt vọng.
+• SYS_CONTINUE_000
+  Em đã đợi anh lâu lắm rồi.
+• SYS_CONTINUE_010
+  Suốt thời gian qua anh ở bên ai thế?
+• SYS_CONTINUE_020
+  Ở Địa Ngục với em vẫn hơn ngoài đời, đúng không?
+• SYS_SETTINGS_000
+  Cài đặt.
+• SYS_SETTINGS_010
+  Anh muốn chỉnh gì cũng được nhé?
+• SYS_SETTINGS_020
+  Cứ chỉnh theo ý anh.
+• SYS_SETTINGS_030
+  Nào, anh muốn chỉnh gì đây?
+• SYS_SETTINGS_000_TEXT
+  Cài đặt.
+• SYS_SETTINGS_010_TEXT
+  Anh muốn chỉnh gì cũng được nhé?
+• SYS_SETTINGS_020_TEXT
+  Cứ chỉnh theo ý anh.
+• SYS_SETTINGS_030_TEXT
+  Nào, anh muốn chỉnh gì đây?
+• SYS_EXIT_000
+  Em vẫn chưa đủ với anh sao...?
+• SYS_EXIT_010
+  Đêm nào đó anh sẽ lại đến chơi với em chứ...?
+• SYS_EXIT_020
+  Em sẽ đợi anh ở Địa Ngục...
+• SYS_POSE_000
+  Hửm? Gì vậy?
+• SYS_POSE_010
+  Có chuyện gì thế?
+• SYS_POSE_020
+  Được thôi. Em đợi anh.
+• SYS_POSE_030
+  Vậy nghỉ một lát nhé.
+• SYS_POSE_040
+  Đang mải nghĩ gì à?
+• SYS_COPYRIGHT
+  ©Alliance Arts Inc.
+• SYS_WINDOW_TITLE_010
+  Drunken Goddess Reflux
+• SYS_WINDOW_TITLE_020
+  Drunken Goddess Reflux
+• SYS_VERSION_000
+  Ver.1.0.0
+• SYS_VERSION_DEMO_000
+  DEMO
+• SYS_VERSION_DEMO_010
+  DEMO Ver.1.0.1
+• EPILOGUE_000_000
+  Con người sinh ra hai lần.
+  Lần đầu là để tồn tại, lần thứ hai mới là để sống.
+• EPILOGUE_000_010
+  Hiện thực đau đớn quá sao? Sống khó đến vậy à?
+  Hi hi. Thế thì lần thứ hai cứ để sau, nhỉ?
+• EPILOGUE_000_020
+  Cạn ly nào, cục cưng!
+• EPILOGUE_010_000
+  Được nâng ly cùng anh, em vui lắm, cục cưng à.
+• EPILOGUE_010_010
+  Cảm ơn anh vì đã tồn tại.
+
+======================================================================
+[UI] Giao diện
+======================================================================
+• SYS_05BTN_ING_000
+  Đổi
+• SYS_05BTN_ING_001
+  Chốt
+• SYS_05BTN_ING_030
+  Chọn một ly
+• SYS_05BTN_ING_010
+  Thưởng thử thách
+• SYS_05BTN_ING_011
+  Điểm cơ bản
+• SYS_05BTN_ING_012
+  Thưởng theo loại
+• SYS_05BTN_ING_013
+  Đặc sản của quán
+• SYS_05BTN_ING_020
+  Mánh say
+• SYS_05BTN_ING_021
+  Độ say yêu cầu
+• SYS_05BTN_ING_022
+  Chưa dùng được
+• SYS_05BTN_ING_040
+  Đổi luật
+• SYS_05BTN_ING_050
+  Đổi
+• SYS_05BTN_ING_051
+  Chấp nhận
+• SYS_05BTN_ING_060
+  Mánh của Femme
+• SYS_05BTN_ING_070
+  Thưởng vượt mức
+• SYS_05BTN_ING_080
+  Đã vượt số bài cầm tối đa
+• SYS_05BTN_ING_081
+  Bỏ bài
+• SYS_05BTN_ING_090
+  Xem trạng thái
+• SYS_05BTN_ING_091
+  Xem bài trên tay
+• SYS_05BTN_SET_000
+  CÀI ĐẶT
+• SYS_05BTN_SET_010
+  Cài đặt chung
+• SYS_05BTN_SET_011
+  Âm thanh
+• SYS_05BTN_SET_012
+  Ngôn ngữ
+• SYS_05BTN_SET_020
+  Thay đổi cài đặt chung.
+• SYS_05BTN_SET_021
+  Thay đổi cài đặt âm thanh.
+• SYS_05BTN_SET_022
+  Thay đổi ngôn ngữ.
+• SYS_05BTN_SET_030
+  Chất lượng đồ họa
+• SYS_05BTN_SET_031
+  Chế độ hiển thị
+• SYS_05BTN_SET_032
+  Độ phân giải
+• SYS_05BTN_SET_033
+  Tốc độ khung hình
+• SYS_05BTN_SET_034
+  Tốc độ hiện chữ
+• SYS_05BTN_SET_035
+  Độ nhạy camera
+• SYS_05BTN_SET_036
+  Đảo chiều camera
+• SYS_05BTN_SET_037
+  Bật
+• SYS_05BTN_SET_038
+  Tắt
+• SYS_05BTN_SET_040
+  Âm lượng tổng
+• SYS_05BTN_SET_041
+  Nhạc nền
+• SYS_05BTN_SET_042
+  Hiệu ứng âm thanh
+• SYS_05BTN_SET_043
+  Giọng nói
+• SYS_05BTN_SET_050
+  Mặc định
+• SYS_05BTN_SET_051
+  Xác nhận
+• SYS_05BTN_SET_052
+  Quay lại
+• SYS_05BTN_SET_060
+  Áp dụng cài đặt?
+• SYS_05BTN_MNU_060
+  OK
+• SYS_05BTN_SET_061
+  CÓ
+• SYS_05BTN_SET_062
+  KHÔNG
+• SYS_05BTN_TTL_000
+  Chơi mới
+• SYS_05BTN_TTL_010
+  Tiếp tục
+• SYS_05BTN_TTL_005
+  99 trận ở Địa Ngục
+• SYS_05BTN_TTL_020
+  Cài đặt
+• SYS_05BTN_TTL_030
+  Thoát game
+• SYS_05BTN_TTL_040
+  Discord
+• SYS_05BTN_TTL_050
+  X (Twitter)
+• SYS_05BTN_TTL_060
+  Báo lỗi
+• SYS_05BTN_TTL_061
+  ĐỘI NGŨ
+• SYS_05BTN_TTL_062
+  Quà lưu niệm
+• SYS_05BTN_TTL_063
+  Hướng dẫn livestream
+• SYS_05BTN_TTL_070
+  Xóa dữ liệu lưu
+• SYS_05BTN_TTL_071
+  Xóa dữ liệu đã lưu?
+• SYS_05BTN_TTL_080
+  Ghi đè dữ liệu đã lưu?
+  (Bạn vẫn giữ cấp độ và xu.)
+• SYS_05BTN_TTL_081
+  Ghi đè dữ liệu đã lưu?
+• SYS_05BTN_TTL_090
+  Thoát game?
+• SYS_05BTN_MNU_000
+  MENU
+• SYS_05BTN_MNU_010
+  Mánh say
+• SYS_05BTN_MNU_011
+  Cài đặt
+• SYS_05BTN_MNU_012
+  Màn hình chính
+• SYS_05BTN_MNU_013
+  Thoát game
+• SYS_05BTN_MNU_014
+  Quay lại
+• SYS_05BTN_MNU_015
+  CẤP
+• SYS_05BTN_MNU_020
+  Độ say tối đa
+• SYS_05BTN_MNU_021
+  Mạng (số nến)
+• SYS_05BTN_MNU_022
+  Số bài cầm ban đầu
+• SYS_05BTN_MNU_023
+  Số bài cầm tối đa
+• SYS_05BTN_MNU_024
+  Linh hồn
+• SYS_05BTN_MNU_030
+  MỚI
+• SYS_05BTN_MNU_040
+  Về màn hình chính?
+  Vòng hiện tại sẽ không được lưu.
+• SYS_05BTN_MNU_041
+  Thoát game?
+  Vòng hiện tại sẽ không được lưu.
+• SYS_05BTN_MNU_050
+  ???
+• SYS_05BTN_MNU_051
+  Độ say yêu cầu: {0}
+• SYS_05BTN_CHO_000
+  Thách đấu Femme
+• SYS_05BTN_CHO_010
+  Khám phá tiếp
+• SYS_05BTN_CHO_020
+  Một ly, một chuyện
+• SYS_05BTN_DRK_SOUL_000
+  Nuốt
+• SYS_05BTN_DRK_SOUL_010
+  Không nuốt
+• SYS_05BTN_INT_000
+  Quan sát
+• SYS_05BTN_INT_010
+  Về quầy bar
+• SYS_05BTN_MOV_000
+  Di chuyển
+• SYS_05BTN_END_000
+  Màn hình chính
+• SYS_05BTN_END_010
+  Thử lại
+• SYS_05BTN_END_020
+  Tiếp tục
+• SYS_05BTN_TURN_000
+  Cấp {0}
+• SYS_05BTN_TURN_010
+  Vòng {0}
+• SYS_05BTN_TURN_020
+  LƯỢT
+• SYS_05BTN_BOARD_000
+  FEMME
+• SYS_05BTN_BOARD_010
+  BẠN
+• SYS_05BTN_EVT_000
+  Bỏ qua
+• SYS_BAR_TIPS
+  Ghi chú
+• SYS_BATTLE_GRASSCHOSEN
+  Chọn
+• SYS_BAR_FEMME
+  Trò chuyện
+• SYS_BAR_NOFEMME
+  Femme đâu rồi?
+• SYS_BAR_DOOR
+  Cửa khóa rồi. Giờ không ra được.
+• SYS_BAR_TOILET_DOOR
+  Cửa vào nhà vệ sinh. Lúc này không mở được.
+• SYS_BAR_SEARCHSTART
+  Bạn cảm nhận được những linh hồn mà Femme vừa nôn ra.
+• SYS_BAR_FAMROOM_DOOR
+  Cửa khóa rồi.
+• SYS_BAR_FAMROOM_STOOL
+  Femme đang nghỉ trong phòng sau.
+• SYS_BAR_FAMROOM_DOCUMENTS
+  Có tài liệu về quá khứ của Femme.
+• SYS_BAR_FAMROOM_DOCUMENTS_READ
+  Đọc
+• SYS_BAR_FAMROOM_DOCUMENTS_CANCEL
+  Hủy
+• SYS_ATTENTION_010
+  Lời nhắn từ quán bar Địa Ngục
+• SYS_ATTENTION_020
+  Lời nhắn từ quán bar Địa Ngục
+  
+  Trò chơi có cảnh sử dụng đồ uống có cồn.
+  
+  Rượu Địa Ngục thì cứ uống thỏa thích.
+  Còn ngoài đời, hãy tuân thủ pháp luật, uống điều độ và biết giới hạn của mình.
+  
+  Khi đấu với ác quỷ, nếu phải đặt cược, hãy cược linh hồn, đừng cược mạng sống.
+  
+  Nào, nâng ly vì Địa Ngục!
+• SYS_BAR_DISCOVERYUSAGI
+  Bạn tìm thấy một mẩu giấy ở chỗ con thỏ.
+• SYS_05BTN_LNG_000
+  English
+• SYS_05BTN_LNG_010
+  日本語
+• SYS_05BTN_LNG_020
+  简体中文
+• SYS_05BTN_LNG_030
+  繁體中文
+• SYS_05BTN_LNG_040
+  한국어
+• SYS_05BTN_LNG_050
+  Русский
+• SYS_05BTN_LNG_060
+  Français
+• SYS_05BTN_LNG_070
+  Deutsch
+• SYS_05BTN_LNG_080
+  Español (España)
+• SYS_05BTN_LNG_090
+  Español (Latinoamérica)
+• SYS_05BTN_LNG_100
+  Italiano
+• SYS_05BTN_LNG_110
+  Português (Brasil)
+• SYS_05BTN_LNG_120
+  Polski
+• SYS_05BTN_LNG_130
+  Türkçe
+• SYS_05BTN_LNG_140
+  ไทย
+• SYS_05BTN_SET_070
+  Bàn phím
+• SYS_05BTN_SET_071
+  QWERTY
+• SYS_05BTN_SET_072
+  COLEMAK
+• SYS_05BTN_SET_073
+  DVORAK
+• SYS_05BTN_SET_074
+  AZERTY
+• SYS_05BTN_SET_075
+  THẤP
+• SYS_05BTN_SET_076
+  TRUNG BÌNH
+• SYS_05BTN_SET_077
+  CAO
+• SYS_05BTN_SET_078
+  CỬA SỔ
+• SYS_05BTN_SET_079
+  TOÀN MÀN HÌNH
+• SYS_05BTN_SET_080
+  KHÔNG VIỀN
+• SYS_05BTN_SET_081
+  30FPS
+• SYS_05BTN_SET_082
+  60FPS
+• SYS_05BTN_SET_083
+  V-Sync
+• SYS_05BTN_SET_084
+  Chậm
+• SYS_05BTN_SET_085
+  Bình thường
+• SYS_05BTN_SET_086
+  Nhanh
+• SYS_05BTN_SET_087
+  TỐI ĐA
+• SYS_AUTOSAVE_000
+  Đã tự động lưu
+• SYS_SELECT_DIFFICULTY
+  Độ khó
+• SYS_SELECT_DIFFICULTY_01_TITLE
+  [Nguyên chất]
+• SYS_SELECT_DIFFICULTY_01_TEXT
+  Độ khó vừa phải.
+  Dành cho người phàm muốn nhâm nhi rượu Địa Ngục.
+• SYS_SELECT_DIFFICULTY_02_TITLE
+  [Nặng đô]
+• SYS_SELECT_DIFFICULTY_02_TEXT
+  Một liều thử thách nặng đô hơn.
+  Dành cho người phàm muốn uống rượu Địa Ngục đến nôn mật xanh mật vàng.
+• SYS_DIALOGUE_99inHELL_TITLE
+  99 trận ở Địa Ngục
+• SYS_DIALOGUE_99inHELL_TEXT
+  Đấu với Femme Soule qua 99 vòng và uống cạn ly Địa Ngục đến giọt cuối!
+  Thắng một vòng để đi tiếp. Bạn có thể boa xu để nhảy đến vòng sau.
+  
+  ● +5 vòng: 400 xu
+  ● +10 vòng: 800 xu
+• SYS_DIALOGUE_99inHELL_CHOICE01
+  Thách đấu vòng tiếp theo
+• SYS_DIALOGUE_99inHELL_CHOICE02
+  Thách đấu vòng +5 (400 xu)
+• SYS_DIALOGUE_99inHELL_CHOICE03
+  Thách đấu vòng +10 (800 xu)
+• SYS_DIALOGUE_FEMMEART_01_TITLE
+  Ác quỷ rượu
+• SYS_DIALOGUE_FEMMEART_01_TEXT
+  Bộ ba bức họa về Femme Soule.
+  Đây là bức thứ nhất.
+  Biết được bức thứ nhất, bạn sẽ thấy bức thứ hai ở một nơi đóng băng.
+  
+  Biết hết cả ba, bạn sẽ bị Femme Soule g█ết.
+• SYS_DIALOGUE_FEMMEART_02_TITLE
+  Suy tàn
+• SYS_DIALOGUE_FEMMEART_02_TEXT
+  Bộ ba bức họa về Femme Soule.
+  Đây là bức thứ hai.
+  Biết được bức thứ hai, bạn sẽ thấy bức thứ ba bên cạnh người canh giữ.
+  
+  Biết hết cả ba, bạn sẽ bị Femme Soule g█ết.
+• SYS_DIALOGUE_FEMMEART_03_TITLE
+  Nữ thần Sinh sản
+• SYS_DIALOGUE_FEMMEART_03_TEXT
+  Bộ ba bức họa về Femme Soule.
+  Đây là bức cuối.
+  █████, một nữ thần sinh sản được thờ phụng thời cổ đại, về sau trở thành ác quỷ Femme Soule.
+  
+  Cục cưng à.
+  Đã biết bí mật của một thiếu nữ rồi thì nếu em g█ết cục cưng, cục cưng cũng đừng trách em nhé?
+• SYS_05BTN_CHO_99
+  Đổi không khí
+• SYS_05BTN_CHO_99_LEVEL1
+  Nhẹ nhàng
+• SYS_05BTN_CHO_99_LEVEL2
+  Địa ngục
+• SYS_05BTN_CHO_99_LEVEL3
+  Trang nghiêm
+• SYS_05BTN_CHO_99_LEVEL4
+  Cuồng nhiệt
+• SYS_05BTN_CHO_99_LEVEL5
+  Thử thách
+• SYS_CONTINUE_EVE_SKIP
+  Bỏ qua các cảnh sự kiện
+  cho đến trận đầu tiên?
+• SYS_CONTINUE_EVE_SKIP_NORMAL
+  Bỏ qua các cảnh sự kiện?
+
+======================================================================
+[Help] Hướng dẫn
+======================================================================
+• HELP_000_TITLE
+  Cò quay Nga: Uống để sống
+• HELP_000_TEXT
+  Định đoạt số phận qua 3 ly. Chuốc ác quỷ say đến mức nôn ra linh hồn là bạn thắng. Bạn nôn trước thì bạn thua.
+  Nâng ly, cược cả linh hồn!
+• HELP_010_TITLE
+  Các bộ rượu Địa Ngục
+• HELP_010_TEXT
+  Đây là bộ rượu dùng để chơi cò quay Nga. Bộ rượu cũng quyết định số xu thưởng. Chọn "Chốt" để chơi với bộ này.
+  Không hợp khẩu vị thì chọn "Đổi".
+• HELP_020_TITLE
+  Bài Mánh say
+• HELP_020_TEXT
+  Bạn phải đạt đủ độ say ghi trên lá bài mới dùng được. Xem kỹ hiệu ứng và yêu cầu, rồi dùng bài trước khi chọn ly. Say mà vẫn đủ khôn để lật kèo!
+• HELP_030_TITLE
+  Xu
+• HELP_030_TEXT
+  Số xu nhận được tùy vào kết quả thắng thua và bộ rượu. Dùng xu để đổi bộ rượu, đổi luật của Femme hoặc tăng sức mạnh linh hồn. Ở Địa Ngục, tiền vẫn có tiếng nói!
+• HELP_040_TITLE
+  Mánh của Femme
+• HELP_040_TEXT
+  Cứ uống 3 ly là Femme đổi luật. Xem hiệu ứng, nếu không ưng thì bỏ xu ra đổi!
+• HELP_050_TITLE
+  Một ly, một chuyện
+• HELP_050_TEXT
+  Vừa nhâm nhi vừa trò chuyện với Femme.
+  Cả hai sẽ bắt đầu trận sau với +1 độ say.
+  Mượn chút men cho thêm can đảm nào!
+• HELP_060_TITLE
+  CẤP
+• HELP_060_TEXT
+  "Độ say" tích lũy khi uống chính là điểm kinh nghiệm! Càng uống, CẤP càng cao!
+  Gan bạn tiến hóa rồi!!!
+
+======================================================================
+[Drink] Đồ uống
+======================================================================
+• SYS_02BOT_10_00
+  Hellmouth
+• SYS_02BOT_20_00
+  Hellquila
+• SYS_02BOT_30_00
+  Nước
+• SYS_02BOT_40_00
+  Hellspirytus
+• SYS_02BOT_50_00
+  Lucifabsinthe
+• SYS_02BOT_60_00
+  Belphemead
+• SYS_02BOT_70_00
+  Asmoretto
+• SYS_02BOT_80_00
+  Satavodka
+• SYS_02BOT_90_00
+  Mammotreau
+• SYS_02BOT_100_00
+  Leviavit
+• SYS_02BOT_110_00
+  Beelzebourbon
+• SYS_02BOT_120_00
+  Astaquila
+
+======================================================================
+[FamRule] Luật của Femme
+======================================================================
+• SYS_01RUL_PV_00
+  Chuẩn bị có trò vui
+• SYS_01RUL_PV_01
+  Thêm Spiritum (độ cồn cấp 9) vào thực đơn
+• SYS_01RUL_01_00
+  Gấp đôi
+• SYS_01RUL_01_01
+  Xu nhận được, xu tiêu và độ cồn của mọi món uống đều gấp đôi.
+  Tiến độ kích hoạt Mánh của Femme cũng gấp đôi.
+• SYS_01RUL_02_00
+  Gấp ba
+• SYS_01RUL_02_01
+  Xu nhận được, xu tiêu và độ cồn của mọi món uống đều gấp ba.
+  Mánh của Femme sẽ kích hoạt ngay lượt sau.
+• SYS_01RUL_03_00
+  Nước giải rượu
+• SYS_01RUL_03_01
+  Thêm Nước vào danh sách đồ uống có thể xuất hiện.
+  Độ cồn mặc định là -3.
+• SYS_01RUL_04_00
+  Hellspirytus
+• SYS_01RUL_04_01
+  Thêm Hellspirytus vào danh sách đồ uống có thể xuất hiện.
+  Độ cồn mặc định là 9.
+• SYS_01RUL_05_00
+  Thất Hỏa
+• SYS_01RUL_05_01
+  Tỉ lệ xuất hiện đặc sản của quán tăng gấp đôi.
+• SYS_01RUL_06_00
+  Astaquila
+• SYS_01RUL_06_01
+  Giảm một nửa độ say của Femme và thêm Astaquila vào danh sách đồ uống có thể xuất hiện.
+  Độ cồn mặc định bằng độ say của Femme sau khi giảm.
+• SYS_01RUL_07_00
+  Mánh hỗn loạn
+• SYS_01RUL_07_01
+  Đổi mọi lá Mánh say trên tay thành lá ngẫu nhiên.
+  (Trừ Gan quỷ và Say bết.)
+• SYS_01RUL_08_00
+  Đột tử
+• SYS_01RUL_08_01
+  Chỉ những món có độ cồn từ 5 trở lên mới xuất hiện.
+• SYS_01RUL_09_00
+  Đầu óc mụ mị
+• SYS_01RUL_09_01
+  Độ say yêu cầu của các lá Mánh say tăng thêm 20.
+• SYS_01RUL_11_00
+  Tận thế
+• SYS_01RUL_11_01
+  Chỉ Nước và Hellspirytus mới xuất hiện.
+  Độ cồn mặc định lần lượt là -3 và 9.
+• SYS_01RUL_12_00
+  Trói tay
+• SYS_01RUL_12_01
+  Lượt này, bạn chỉ dùng được một loại Mánh say được chọn ngẫu nhiên.
+• SYS_01RUL_13_00
+  Quỷ ra lệnh
+• SYS_01RUL_13_01
+  Độ say của Femme giảm một lượng bằng độ cồn của món cô ấy uống.
+• SYS_01RUL_14_00
+  Ly cuối
+• SYS_01RUL_14_01
+  Chỉ có thể đánh bại Femme bằng một cú Vượt mức (vượt độ say tối đa +10).
+  Nếu vượt độ say tối đa mà chưa đạt mức đó, độ say của cô ấy sẽ trở về mức tối đa -6.
+• SYS_01RUL_15_00
+  Dư âm cơn say
+• SYS_01RUL_15_01
+  Một lá ngẫu nhiên trên tay biến thành Say bết.
+  Say bết làm tăng lượng độ say nhận được.
+• SYS_01RUL_16_00
+  Xáo mù
+• SYS_01RUL_16_01
+  Úp và xáo tất cả lá Mánh say bạn có thể dùng.
+• SYS_01RUL_17_00
+  Phúc lành của Femme
+• SYS_01RUL_17_01
+  Nếu không uống món nặng hơn Femme, độ say tối đa của bạn giảm 10.
+• SYS_01RUL_18_00
+  Lệnh cấm
+• SYS_01RUL_18_01
+  Trong lượt này, một số lá ngẫu nhiên trên tay sẽ không dùng được.
+• SYS_01RUL_19_00
+  Thuế dùng mánh
+• SYS_01RUL_19_01
+  Dùng lá Mánh say sẽ tốn xu.
+
+======================================================================
+[Trick] Mánh say
+======================================================================
+• SYS_00TRK_PV_00
+  Dùng dùi đục đá để tỉnh rượu
+• SYS_00TRK_PV_01
+  Giảm 3 độ say
+• SYS_00TRK_00_01
+  Cấp 1
+• SYS_00TRK_00_02
+  Cấp 2
+• SYS_00TRK_00_03
+  Cấp 3
+• SYS_00TRK_00_04
+  Cấp MAX
+• SYS_00TRK_01_00
+  Soi ly
+• SYS_00TRK_01_01
+  Châm lửa để soi xem một ly đựng gì.
+• SYS_00TRK_01_02
+  Châm lửa để soi xem một ly đựng gì.
+  Có 30% khả năng soi thêm một ly ngẫu nhiên.
+• SYS_00TRK_01_03
+  Châm lửa để soi xem một ly đựng gì.
+  Có 60% khả năng soi thêm một ly ngẫu nhiên.
+• SYS_00TRK_01_04
+  Châm lửa để soi xem một ly đựng gì.
+  Có 90% khả năng soi thêm một ly ngẫu nhiên.
+• SYS_00TRK_02_00
+  Hai tay hai ly
+• SYS_00TRK_02_01
+  Chọn hai ly để uống.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_02_02
+  Chọn hai ly để uống. Có 10% khả năng giảm một nửa lượng độ say nhận từ hai ly đó.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_02_03
+  Chọn hai ly để uống. Có 25% khả năng giảm một nửa lượng độ say nhận từ hai ly đó.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_02_04
+  Chọn hai ly để uống. Có 50% khả năng giảm một nửa lượng độ say nhận từ hai ly đó.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_03_00
+  Hạ nhiệt
+• SYS_00TRK_03_01
+  Hạ nhiệt bằng dùi đục đá.
+  Giảm 8 độ say và giảm 3 độ say tối đa.
+• SYS_00TRK_03_02
+  Hạ nhiệt bằng dùi đục đá.
+  Giảm 8 độ say và giảm 2 độ say tối đa.
+• SYS_00TRK_03_03
+  Hạ nhiệt bằng dùi đục đá.
+  Giảm 8 độ say và giảm 1 độ say tối đa.
+• SYS_00TRK_03_04
+  Hạ nhiệt bằng dùi đục đá.
+  Giảm 10 độ say và giảm 1 độ say tối đa.
+• SYS_00TRK_04_00
+  Phúc lành của quỷ
+• SYS_00TRK_04_01
+  Cầu xin ác quỷ.
+  Tăng gấp đôi độ cồn của một ly bạn chọn.
+• SYS_00TRK_04_02
+  Cầu xin ác quỷ.
+  Tăng gấp ba độ cồn của một ly bạn chọn.
+• SYS_00TRK_04_03
+  Cầu xin ác quỷ.
+  Tăng gấp bốn độ cồn của một ly bạn chọn.
+• SYS_00TRK_04_04
+  Cầu xin ác quỷ.
+  Tăng gấp năm độ cồn của một ly bạn chọn.
+• SYS_00TRK_05_00
+  Chuông lú
+• SYS_00TRK_05_01
+  Femme bị lú và uống 2 ly. Tỉ lệ thất bại 50%.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_05_02
+  Femme bị lú và uống 2 ly. Tỉ lệ thất bại 30%.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_05_03
+  Femme bị lú và uống 2 ly. Tỉ lệ thất bại 10%.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_05_04
+  Femme bị lú và uống 2 ly. Luôn thành công.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_06_00
+  Đột phá
+• SYS_00TRK_06_01
+  Đập vỡ một ly tùy chọn. Sau đó, bạn sẽ không được tự chọn ly nữa.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_06_02
+  Đập vỡ một ly tùy chọn. Sau đó, bạn sẽ không được tự chọn ly nữa. Có 50% khả năng nhận một lá Soi ly ở lượt rút bài.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_06_03
+  Đập vỡ một ly tùy chọn. Sau đó, bạn sẽ không được tự chọn ly nữa. Nhận một lá Soi ly ở lượt rút bài.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_06_04
+  Đập vỡ một ly tùy chọn. Sau đó, bạn sẽ không được tự chọn ly nữa. Nhận 2 lá Soi ly ở lượt rút bài.
+  Dùng lá này sẽ vào ngay bước chọn ly.
+• SYS_00TRK_07_00
+  Doping
+• SYS_00TRK_07_01
+  Với mỗi ly đã uống, rút một lá Gan quỷ cấp 1.
+  Mỗi lá Gan quỷ cấp 1 giảm 1 điểm độ say nhận được.
+• SYS_00TRK_07_02
+  Với mỗi ly đã uống, rút một lá Gan quỷ cấp 2.
+  Mỗi lá Gan quỷ cấp 2 giảm 2 điểm độ say nhận được.
+• SYS_00TRK_07_03
+  Với mỗi ly đã uống, rút một lá Gan quỷ cấp 3.
+  Mỗi lá Gan quỷ cấp 3 giảm 3 điểm độ say nhận được.
+• SYS_00TRK_07_04
+  Với mỗi ly đã uống, rút một lá Gan quỷ Cấp MAX.
+  Mỗi lá Gan quỷ Cấp MAX giảm 4 điểm độ say nhận được.
+• SYS_00TRK_08_00
+  Thiên đường hay Địa Ngục
+• SYS_00TRK_08_01
+  Tung xu để biến một ly thành Nước hoặc Hellspirytus.
+• SYS_00TRK_08_02
+  Tung xu để biến một ly thành Nước hoặc Hellspirytus.
+  Xu quay ở 50% tốc độ.
+• SYS_00TRK_08_03
+  Tung xu để biến một ly thành Nước hoặc Hellspirytus.
+  Xu quay ở 25% tốc độ.
+• SYS_00TRK_08_04
+  Tung xu để biến một ly thành Nước hoặc Hellspirytus.
+  Xu quay ở 10% tốc độ.
+• SYS_00TRK_09_00
+  Nụ hôn ọe
+• SYS_00TRK_09_01
+  Dồn lượng độ say nhận được trong lượt này sang Femme Soule và chuyển ngay sang bước chọn ly. Sau lượt rút bài kế tiếp, tay bạn sẽ trống.
+• SYS_00TRK_09_02
+  Dồn lượng độ say nhận được trong lượt này sang Femme Soule và chuyển ngay sang bước chọn ly. Sau lượt rút bài kế tiếp, bạn chỉ có 1 lá Soi ly.
+• SYS_00TRK_09_03
+  Dồn lượng độ say nhận được trong lượt này sang Femme Soule và chuyển ngay sang bước chọn ly. Sau lượt rút bài kế tiếp, bạn chỉ có 2 lá Soi ly.
+• SYS_00TRK_09_04
+  Dồn lượng độ say nhận được trong lượt này sang Femme Soule và chuyển ngay sang bước chọn ly. Sau lượt rút bài kế tiếp, bạn chỉ có 3 lá Soi ly.
+• SYS_00TRK_10_00
+  Ly làm lại
+• SYS_00TRK_10_01
+  Đổi các lá Mánh say trên tay thành lá ngẫu nhiên trong nhóm bài hiện tại.
+• SYS_00TRK_10_02
+  Đổi các lá Mánh say trên tay thành lá ngẫu nhiên trong nhóm bài hiện tại.
+  Có 25% khả năng nhận thêm một lá Soi ly.
+• SYS_00TRK_10_03
+  Đổi các lá Mánh say trên tay thành lá ngẫu nhiên trong nhóm bài hiện tại.
+  Có 50% khả năng nhận thêm một lá Soi ly.
+• SYS_00TRK_10_04
+  Đổi các lá Mánh say trên tay thành lá ngẫu nhiên trong nhóm bài hiện tại.
+  Nhận thêm một lá Soi ly.
+• SYS_00TRK_101_00_01
+  Gan quỷ cấp 1
+• SYS_00TRK_101_00_02
+  Gan quỷ cấp 2
+• SYS_00TRK_101_00_03
+  Gan quỷ cấp 3
+• SYS_00TRK_101_00_04
+  Gan quỷ Cấp MAX
+• SYS_00TRK_101_01
+  Khi bạn uống một ly, lượng độ say nhận được giảm 1.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_101_02
+  Khi bạn uống một ly, lượng độ say nhận được giảm 2.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_101_03
+  Khi bạn uống một ly, lượng độ say nhận được giảm 3.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_101_04
+  Khi bạn uống một ly, lượng độ say nhận được giảm 4.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_201_00_01
+  Say bết cấp 1
+• SYS_00TRK_201_00_02
+  Say bết cấp 2
+• SYS_00TRK_201_00_03
+  Say bết cấp 3
+• SYS_00TRK_201_00_04
+  Say bết Cấp MAX
+• SYS_00TRK_201_01
+  Khi bạn uống một ly, lượng độ say nhận được tăng thêm 1.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_201_02
+  Khi bạn uống một ly, lượng độ say nhận được tăng thêm 2.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_201_03
+  Khi bạn uống một ly, lượng độ say nhận được tăng thêm 3.
+  Lá bài biến mất sau hai lượt.
+• SYS_00TRK_201_04
+  Khi bạn uống một ly, lượng độ say nhận được tăng thêm 4.
+  Lá bài biến mất sau hai lượt.
+
+======================================================================
+[SoulsSkill] Kỹ năng Linh hồn
+======================================================================
+• SOULS_UNIQUE_PRIDE01_NAME
+  Linh hồn Kiêu ngạo Ⅰ
+• SOULS_UNIQUE_PRIDE01_TEXT
+  Rượu Địa Ngục "Lucifabsinthe" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Thiên đường hay Địa Ngục" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_PRIDE02_NAME
+  Linh hồn Kiêu ngạo Ⅱ
+• SOULS_UNIQUE_PRIDE02_TEXT
+  Lá "Thiên đường hay Địa Ngục" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_PRIDE03_NAME
+  Linh hồn Kiêu ngạo Ⅲ
+• SOULS_UNIQUE_PRIDE03_TEXT
+  Lá "Thiên đường hay Địa Ngục" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_PRIDE04_NAME
+  Linh hồn Kiêu ngạo Ⅳ
+• SOULS_UNIQUE_PRIDE04_TEXT
+  Lá "Thiên đường hay Địa Ngục" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_PRIDE05_NAME
+  Linh hồn Kiêu ngạo Ⅴ
+• SOULS_COMMON_PRIDE05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Lucifabsinthe" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_SLOTH01_NAME
+  Linh hồn Lười biếng Ⅰ
+• SOULS_UNIQUE_SLOTH01_TEXT
+  Rượu Địa Ngục "Belphemead" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Chuông lú" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_SLOTH02_NAME
+  Linh hồn Lười biếng Ⅱ
+• SOULS_UNIQUE_SLOTH02_TEXT
+  Lá "Chuông lú" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_SLOTH03_NAME
+  Linh hồn Lười biếng Ⅲ
+• SOULS_UNIQUE_SLOTH03_TEXT
+  Lá "Chuông lú" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_SLOTH04_NAME
+  Linh hồn Lười biếng Ⅳ
+• SOULS_UNIQUE_SLOTH04_TEXT
+  Lá "Chuông lú" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_SLOTH05_NAME
+  Linh hồn Lười biếng Ⅴ
+• SOULS_COMMON_SLOTH05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Belphemead" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_LUST01_NAME
+  Linh hồn Dục vọng Ⅰ
+• SOULS_UNIQUE_LUST01_TEXT
+  Rượu Địa Ngục "Asmoretto" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Nụ hôn ọe" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_LUST02_NAME
+  Linh hồn Dục vọng Ⅱ
+• SOULS_UNIQUE_LUST02_TEXT
+  Lá "Nụ hôn ọe" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_LUST03_NAME
+  Linh hồn Dục vọng Ⅲ
+• SOULS_UNIQUE_LUST03_TEXT
+  Lá "Nụ hôn ọe" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_LUST04_NAME
+  Linh hồn Dục vọng Ⅳ
+• SOULS_UNIQUE_LUST04_TEXT
+  Lá "Nụ hôn ọe" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_LUST05_NAME
+  Linh hồn Dục vọng Ⅴ
+• SOULS_COMMON_LUST05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Asmoretto" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_WRATH01_NAME
+  Linh hồn Cuồng nộ Ⅰ
+• SOULS_UNIQUE_WRATH01_TEXT
+  Rượu Địa Ngục "Satavodka" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Đột phá" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_WRATH02_NAME
+  Linh hồn Cuồng nộ Ⅱ
+• SOULS_UNIQUE_WRATH02_TEXT
+  Lá "Đột phá" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_WRATH03_NAME
+  Linh hồn Cuồng nộ Ⅲ
+• SOULS_UNIQUE_WRATH03_TEXT
+  Lá "Đột phá" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_WRATH04_NAME
+  Linh hồn Cuồng nộ Ⅳ
+• SOULS_UNIQUE_WRATH04_TEXT
+  Lá "Đột phá" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_WRATH05_NAME
+  Linh hồn Cuồng nộ Ⅴ
+• SOULS_COMMON_WRATH05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Satavodka" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_GREED01_NAME
+  Linh hồn Tham lam Ⅰ
+• SOULS_UNIQUE_GREED01_TEXT
+  Rượu Địa Ngục "Mammotreau" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Phúc lành của quỷ" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_GREED02_NAME
+  Linh hồn Tham lam Ⅱ
+• SOULS_UNIQUE_GREED02_TEXT
+  Lá "Phúc lành của quỷ" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_GREED03_NAME
+  Linh hồn Tham lam Ⅲ
+• SOULS_UNIQUE_GREED03_TEXT
+  Lá "Phúc lành của quỷ" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_GREED04_NAME
+  Linh hồn Tham lam Ⅳ
+• SOULS_UNIQUE_GREED04_TEXT
+  Lá "Phúc lành của quỷ" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_GREED05_NAME
+  Linh hồn Tham lam Ⅴ
+• SOULS_COMMON_GREED05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Mammotreau" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_ENVY01_NAME
+  Linh hồn Đố kỵ Ⅰ
+• SOULS_UNIQUE_ENVY01_TEXT
+  Rượu Địa Ngục "Leviavit" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Ly làm lại" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_ENVY02_NAME
+  Linh hồn Đố kỵ Ⅱ
+• SOULS_UNIQUE_ENVY02_TEXT
+  Lá "Ly làm lại" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_ENVY03_NAME
+  Linh hồn Đố kỵ Ⅲ
+• SOULS_UNIQUE_ENVY03_TEXT
+  Lá "Ly làm lại" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_ENVY04_NAME
+  Linh hồn Đố kỵ Ⅳ
+• SOULS_UNIQUE_ENVY04_TEXT
+  Lá "Ly làm lại" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_ENVY05_NAME
+  Linh hồn Đố kỵ Ⅴ
+• SOULS_COMMON_ENVY05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Leviavit" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_GLUTTONY01_NAME
+  Linh hồn Phàm ăn Ⅰ
+• SOULS_UNIQUE_GLUTTONY01_TEXT
+  Rượu Địa Ngục "Beelzebourbon" giờ đây có thể xuất hiện trong cò quay Nga.
+  Sau khi bạn uống nó, bạn sẽ nhận được lá "Doping" trong lượt rút bài kế tiếp.
+• SOULS_UNIQUE_GLUTTONY02_NAME
+  Linh hồn Phàm ăn Ⅱ
+• SOULS_UNIQUE_GLUTTONY02_TEXT
+  Lá "Doping" sẽ được tăng cường.
+  Hiệu ứng Cấp 2 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_GLUTTONY03_NAME
+  Linh hồn Phàm ăn Ⅲ
+• SOULS_UNIQUE_GLUTTONY03_TEXT
+  Lá "Doping" sẽ được tăng cường.
+  Hiệu ứng Cấp 3 sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_GLUTTONY04_NAME
+  Linh hồn Phàm ăn Ⅳ
+• SOULS_UNIQUE_GLUTTONY04_TEXT
+  Lá "Doping" sẽ được tăng cường.
+  Hiệu ứng Cấp MAX sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_GLUTTONY05_NAME
+  Linh hồn Phàm ăn Ⅴ
+• SOULS_COMMON_GLUTTONY05_TEXT
+  Trong vòng kế tiếp, rượu Địa Ngục "Beelzebourbon" sẽ có tỉ lệ xuất hiện cao hơn.
+• SOULS_UNIQUE_DAREKA01_NAME
+  Linh hồn Lạc lối Ⅰ
+• SOULS_UNIQUE_DAREKA01_TEXT
+  Các lá Mánh say "Soi ly", "Hai tay hai ly" và "Hạ nhiệt" sẽ được tăng cường. Hiệu ứng Cấp 2 của chúng sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_DAREKA02_NAME
+  Linh hồn Lạc lối Ⅱ
+• SOULS_UNIQUE_DAREKA02_TEXT
+  Các lá Mánh say "Soi ly", "Hai tay hai ly" và "Hạ nhiệt" sẽ được tăng cường, và Hiệu ứng Cấp 3 của chúng sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_UNIQUE_DAREKA03_NAME
+  Linh hồn Lạc lối Ⅲ
+• SOULS_UNIQUE_DAREKA03_TEXT
+  Các lá Mánh say "Soi ly", "Hai tay hai ly" và "Hạ nhiệt" sẽ được tăng cường, và Hiệu ứng Cấp MAX của chúng sẽ khả dụng khi độ say của bạn đủ cao.
+• SOULS_COMMON_MISER01_NAME
+  Linh hồn Keo kiệt
+• SOULS_COMMON_MISER01_TEXT
+  Chỉ trong vòng kế tiếp, lượng xu nhận được sẽ nhân đôi.
+• SOULS_COMMON_REJECTION01_NAME
+  Linh hồn Bất dung
+• SOULS_COMMON_REJECTION01_TEXT
+  Chỉ trong vòng kế tiếp, bạn có thể dùng "Đổi" thêm một lần mỗi lượt mà không mất gì.
+• SOULS_COMMON_DRUNKARD01_NAME
+  Linh hồn Bợm nhậu
+• SOULS_COMMON_DRUNKARD01_TEXT
+  Trong vòng kế tiếp, độ say tối đa của bạn tăng thêm 6.
+• SOULS_COMMON_BLESSED01_NAME
+  Linh hồn Được ban phước
+• SOULS_COMMON_BLESSED01_TEXT
+  Trong vòng kế tiếp, số bài cầm ban đầu tăng thêm 1.
+  Ngoài ra, độ say yêu cầu để dùng các lá Mánh say sẽ giảm đi 3.
+• SOULS_UNIQUE_CHARITY01_NAME
+  Linh hồn Từ bi
+• SOULS_UNIQUE_CHARITY01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_HOPE01_NAME
+  Linh hồn Mong mỏi
+• SOULS_UNIQUE_HOPE01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_FAITH01_NAME
+  Linh hồn Trung thành
+• SOULS_UNIQUE_FAITH01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_PRUDENCE01_NAME
+  Linh hồn Cẩn trọng
+• SOULS_UNIQUE_PRUDENCE01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_JUSTICE01_NAME
+  Linh hồn Công bằng
+• SOULS_UNIQUE_JUSTICE01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_COURAGE01_NAME
+  Linh hồn Dũng cảm
+• SOULS_UNIQUE_COURAGE01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_ORDER01_NAME
+  Linh hồn Kiên định
+• SOULS_UNIQUE_ORDER01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+• SOULS_UNIQUE_ICE01_NAME
+  Linh hồn bị nguyền Ⅰ
+• SOULS_UNIQUE_ICE01_TEXT
+  Độ say tối đa của bạn tăng thêm 5.
+  Bạn có thể dùng "Đổi" thêm một lần mỗi lượt mà không mất gì.
+• SOULS_UNIQUE_ICE02_NAME
+  Linh hồn bị nguyền Ⅱ
+• SOULS_UNIQUE_ICE02_TEXT
+  Độ say tối đa của bạn tăng thêm 8.
+  Bạn có thể dùng "Đổi" thêm một lần mỗi lượt mà không mất gì.
+• SOULS_UNIQUE_ICE03_NAME
+  Linh hồn bị nguyền Ⅲ
+• SOULS_UNIQUE_ICE03_TEXT
+  Độ say tối đa của bạn tăng thêm 12.
+  Bạn có thể dùng "Đổi" thêm một lần mỗi lượt mà không mất gì.
+• SOULS_SPECIAL_SILVER01_NAME
+  Linh hồn Bạc
+• SOULS_SPECIAL_SILVER01_TEXT
+  Số bài cầm tối đa của bạn tăng thêm 1.
+  Bạn sẽ có thể mang ra một chìa khóa đặc biệt.
+• SOULS_SPECIAL_GOLD01_NAME
+  Linh hồn Vàng
+• SOULS_SPECIAL_GOLD01_TEXT
+  Số bài cầm tối đa của bạn tăng thêm 1.
+  Bạn sẽ có thể mang ra một chìa khóa đặc biệt.
+
+======================================================================
+[Battle] Chiến đấu
+======================================================================
+• BATTLE_BOTTLE_PHASE000_000
+  Cò quay Nga với rượu Địa Ngục.
+• BATTLE_BOTTLE_PHASE000_010
+  Anh yêu, không thích kiểu này sao?
+• BATTLE_BOTTLE_PHASE000_020
+  Vậy anh muốn ly nào kết liễu mình?
+• BATTLE_BOTTLE_PHASE000_030
+  Anh sẽ thích chứ?
+• BATTLE_BOTTLE_PHASE000_040
+  Chơi một combo thế này nhé.
+• BATTLE_BOTTLE_PHASE000_100
+  Đi nào, chơi cho đến chết!
+• BATTLE_BOTTLE_PHASE000_110
+  Ly nào hợp khẩu vị anh yêu nhỉ?
+• BATTLE_BOTTLE_PHASE000_120
+  Em muốn anh tận hưởng thêm cả Địa Ngục.
+• BATTLE_BOTTLE_PHASE000_130
+  Tình yêu của em đã đủ chưa nào?
+• BATTLE_BOTTLE_PHASE000_140
+  Hì hì. Đi nào, quậy cho hoang dã hơn nữa!
+• BATTLE_BOTTLE_PHASE000_200
+  Lần này, anh sẽ chết vì em, đúng không?
+• BATTLE_BOTTLE_PHASE000_210
+  Nhận hết tình yêu của em đi, được không?
+• BATTLE_BOTTLE_PHASE000_220
+  Lần này, em sẽ kết liễu anh.
+• BATTLE_BOTTLE_PHASE000_230
+  Uống hết tình yêu của em đi, được không?
+• BATTLE_BOTTLE_PHASE000_240
+  Ta có nên nâng ly mãi mãi cùng nhau không?
+• BATTLE_BOTTLE_PHASE000_400
+  Rim de Lacent!
+• BATTLE_BOTTLE_PHASE000_410
+  Bleeeurgh! Nâng ly chúc mừng cái chết!
+• BATTLE_BOTTLE_PHASE000_420
+  Ly nào cũng hấp dẫn chết đi được!
+• BATTLE_BOTTLE_PHASE000_430
+  Ly nào sẽ thắng đây?
+• BATTLE_BOTTLE_PHASE000_440
+  Nào, cùng nâng ly!
+• BATTLE_BOTTLE_PHASE000_450
+  Chọn Địa Ngục yêu thích của anh đi!
+• BATTLE_BOTTLE_PHASE000_460
+  Can đảm lên nào! Kết thúc cho thật nổ luôn!
+• BATTLE_BOTTLE_PHASE000_470
+  Đi thôi, uống đi.
+• BATTLE_BOTTLE_PHASE000_480
+  Ta-da!
+• BATTLE_BOTTLE_PHASE000_490
+  Sẵn sàng say rồi chứ?
+• BATTLE_BOTTLE_PHASE010_000
+  Để rượu Địa Ngục khiến anh sướng đến mức muốn chết, được chứ?
+• BATTLE_BOTTLE_PHASE010_010
+  Anh thích cảm giác hồi hộp, phải không?
+• BATTLE_BOTTLE_PHASE010_020
+  Em muốn làm chuyện đó với cái này, cục cưng.
+• BATTLE_BOTTLE_PHASE020_000
+  Hmm, em nên chọn cái nào nhỉ?
+• BATTLE_BOTTLE_PHASE020_010
+  Ồ, cảm giác tê tê này? Tim đập thình thịch này?
+• BATTLE_BOTTLE_PHASE020_020
+  Hị hị. Em bảo lưu cái này đặc biệt cho anh.
+• BATTLE_BOTTLE_PHASE020_030
+  Đôi khi thì chỉ cần cảm nhận thôi mà!
+• BATTLE_BOTTLE_PHASE030_000
+  Samba, rumba, Rio de Janeiro!
+• BATTLE_BOTTLE_PHASE030_010
+  Uống, uống, uống, uống thật nhanh!
+• BATTLE_BOTTLE_PHASE030_020
+  Ôi ôi ôi ôi!
+• BATTLE_BOTTLE_PHASE030_030
+  Anh muốn gì? Anh muốn gì?!!
+• BATTLE_BOTTLE_PHASE040_000
+  Chọn đi.
+• BATTLE_BOTTLE_PHASE040_010
+  Đây là loại rượu Địa Ngục tinh túy nhất.
+• BATTLE_BOTTLE_PHASE040_020
+  Anh muốn chết vì cái nào?
+• BATTLE_BOTTLE_PHASE040_030
+  Cò quay Nga.
+• BATTLE_BOTTLE_PHASE040_040
+  Nhanh lên, nhanh lên, nhanh lên.
+• BATTLE_BOTTLE_PHASE040_100
+  Nhiều hơn! Nhiều hơn! Nhiều Địa Ngục hơn cho anh!
+• BATTLE_BOTTLE_PHASE040_110
+  Cái mà anh cần là Địa Ngục, cục cưng.
+• BATTLE_BOTTLE_PHASE040_120
+  Sẽ ổn thôi. Em hứa, sẽ ổn thôi.
+• BATTLE_BOTTLE_PHASE040_130
+  Em sẽ khiến anh quên đi thực tại.
+• BATTLE_BOTTLE_PHASE040_140
+  Hãy vui vẻ đi, được không?
+• BATTLE_B-CANCEL_PHASE000_000
+  Hi hi.
+• BATTLE_B-CANCEL_PHASE000_010
+  Cũng được đấy.
+• BATTLE_B-CANCEL_PHASE000_020
+  Ly này?
+• BATTLE_B-CANCEL_PHASE000_030
+  Thôi thì?
+• BATTLE_B-CANCEL_PHASE020_000
+  Được rồi, được rồi.
+• BATTLE_B-CANCEL_PHASE020_010
+  Ồ?
+• BATTLE_B-CANCEL_PHASE020_020
+  Chạy trốn à?
+• BATTLE_B-CANCEL_PHASE020_030
+  Đi thôi, uống đi!
+• BATTLE_B-CANCEL_PHASE040_000
+  Con mồi nhỏ của em.
+• BATTLE_B-CANCEL_PHASE040_010
+  Anh không thể thay đổi số phận.
+• BATTLE_B-CANCEL_PHASE040_020
+  Anh yêu của em đây.
+• BATTLE_B-CANCEL_PHASE040_030
+  Hề hê hê hê.
+• BATTLE_B-CANCEL_PHASE040_040
+  Anh sẽ không trốn được.
+• BATTLE_B-CANCEL_PHASE040_050
+  Dù anh chọn gì, anh vẫn ở trong Địa Ngục của em.
+• BATTLE_B-CONFIRM_PHASE000_000
+  Hi hi.
+• BATTLE_B-CONFIRM_PHASE000_010
+  Đến đây, chơi chút nào.
+• BATTLE_B-CONFIRM_PHASE000_020
+  Tuyệt!
+• BATTLE_B-CONFIRM_PHASE000_030
+  Được rồi!
+• BATTLE_B-CONFIRM_PHASE020_000
+  Tốt rồi!
+• BATTLE_B-CONFIRM_PHASE020_010
+  Bắt đầu rồi!
+• BATTLE_B-CONFIRM_PHASE020_020
+  Đến đây, uống đi!
+• BATTLE_B-CONFIRM_PHASE020_030
+  Vui quá!
+• BATTLE_B-CONFIRM_PHASE040_000
+  Đến đây, cùng nhau say đi.
+• BATTLE_B-CONFIRM_PHASE040_010
+  Hiểu rồi.
+• BATTLE_B-CONFIRM_PHASE040_020
+  Tùy cục cưng chọn.
+• BATTLE_B-CONFIRM_PHASE040_030
+  Chốt deal rồi.
+• BATTLE_B-CONFIRM_PHASE040_040
+  Không hối tiếc?
+• BATTLE_B-CONFIRM_PHASE040_050
+  Nâng ly vì một bữa tiệc Địa Ngục ngon lành nào.
+• BATTLE_B-CHOICE_PHASE000_000
+  Híc híc, ly đầu tiên của vòng này.
+• BATTLE_B-CHOICE_PHASE000_010
+  Đi thôi, cục cưng, em có thể chọn trước.
+• BATTLE_B-CHOICE_PHASE000_020
+  Chọn đi, cục cưng.
+• BATTLE_B-CHOICE_PHASE000_030
+  Để đêm nay thật kích thích nhé.
+• BATTLE_B-CHOICE_PHASE000_040
+  Mình làm cho nhau sướng, được không?
+• BATTLE_B-CHOICE_PHASE000_050
+  Quỷ dữ cũng tôn trọng ý chí tự do đấy, anh biết mà.
+• BATTLE_CHEERS_PHASE000_000
+  Cạn ly.
+• BATTLE_CHEERS_PHASE000_010
+  Vì tình yêu và định mệnh.
+• BATTLE_CHEERS_PHASE000_020
+  Chúc cho anh và em, cục cưng.
+• BATTLE_CHEERS_PHASE000_030
+  Chuốc em say cho đã nhé, được không?
+• BATTLE_CHEERS_PHASE000_040
+  Uống, hoặc chết.
+• BATTLE_CHEERS_PHASE020_000
+  Cạn ly!
+• BATTLE_CHEERS_PHASE020_010
+  Tim em đập thình thịch!
+• BATTLE_CHEERS_PHASE020_020
+  Chúc tình yêu và số phận!
+• BATTLE_CHEERS_PHASE020_030
+  Hãy tan chảy đi!
+• BATTLE_CHEERS_PHASE020_040
+  Yaaaaa!
+• BATTLE_CHEERS_PHASE020_050
+  Hú hú!
+• BATTLE_CHEERS_PHASE040_000
+  Hãy uống đi!
+• BATTLE_CHEERS_PHASE040_010
+  Tim em đập thình thịch!
+• BATTLE_CHEERS_PHASE040_020
+  Chúc tình yêu và số phận!
+• BATTLE_CHEERS_PHASE040_030
+  Nâng ly vì cái chết của anh yêu!
+• BATTLE_CHEERS_PHASE040_040
+  A ha ha ha!
+• BATTLE_CHEERS_PHASE040_050
+  Chúc cho vĩnh cửu của chúng ta!
+• BATTLE_CHEERS_PHASE999_000
+  Chúc anh yêu luôn hạnh phúc!
+• BATTLE_D-LOW_PHASE000_000
+  Hửm?
+• BATTLE_D-LOW_PHASE000_010
+  Ừm.
+• BATTLE_D-LOW_PHASE000_020
+  Xì.
+• BATTLE_D-LOW_PHASE000_030
+  Ơ kìa.
+• BATTLE_D-LOW_PHASE040_000
+  Hả?
+• BATTLE_D-LOW_PHASE040_010
+  Hử?
+• BATTLE_D-LOW_PHASE040_020
+  Chỉ nước vậy sao?
+• BATTLE_D-LOW_PHASE040_030
+  Quá nhàm chán.
+• BATTLE_D-HIGH_PHASE000_000
+  Ưm!
+• BATTLE_D-HIGH_PHASE000_010
+  Đúng chỗ rồi!
+• BATTLE_D-HIGH_PHASE000_020
+  Ôi, rát mà đã quá!
+• BATTLE_D-HIGH_PHASE000_030
+  Đúng là thứ em cần!
+• BATTLE_D-HIGH_PHASE000_040
+  Em đang nóng lên rồi!
+• BATTLE_D-HIGH_PHASE040_000
+  Viva rượu!
+• BATTLE_D-HIGH_PHASE040_010
+  A ha ha!
+• BATTLE_D-HIGH_PHASE040_020
+  Ha ha ha!
+• BATTLE_D-HIGH_PHASE040_030
+  Ồ, em cần cái này!
+• BATTLE_D-HIGH_PHASE040_040
+  Đang tác động rồi!
+• BATTLE_D-HIGH_PHASE040_050
+  Linh hồn em run rẩy!
+• BATTLE_D-TRICK_PHASE000_000
+  Hì hì. Ly rượu này có cho anh ý tưởng gì không?
+• BATTLE_D-TRICK_PHASE000_010
+  Em để anh chơi theo cách anh thích.
+• BATTLE_D-TRICK_PHASE000_020
+  Tự do đổ lỗi cho cái rượu đi.
+• BATTLE_D-TRICK_PHASE000_030
+  Em nhận hết. Cả phần cuối cùng.
+• BATTLE_D-TRICK_PHASE020_000
+  Làm bất cứ điều gì anh thích, cục cưng!
+• BATTLE_D-TRICK_PHASE020_010
+  Đập mạnh vào mình đi, cục cưng!
+• BATTLE_D-TRICK_PHASE020_020
+  Đi nào, đi nào, bắt đầu đi!
+• BATTLE_D-TRICK_PHASE020_030
+  Em chỉ thích làm điều xấu thôi.
+• BATTLE_D-TRICK_PHASE040_000
+  Hi hi. A ha ha ha!
+• BATTLE_D-TRICK_PHASE040_010
+  Anh không thể chống lại định mệnh.
+• BATTLE_D-TRICK_PHASE040_020
+  Em sẽ tha thứ cho mọi tội lỗi.
+• BATTLE_D-TRICK_PHASE040_030
+  Quỷ dữ chấp nhận từng linh hồn, anh biết mà.
+• BATTLE_F-TRICK_FIRST_000
+  Ehehe. Tại sao không khiến trò chơi vui vẻ hơn một chút,
+  để anh không chán?
+• BATTLE_F-TRICK_DOUBLE_000
+  Anh thích mạnh, phải không?
+• BATTLE_F-TRICK_DOUBLE_010
+  Hãy vui vẻ gấp đôi!
+• BATTLE_F-TRICK_CHASER_000
+  Đây chính là điều anh muốn, phải không?
+• BATTLE_F-TRICK_CHASER_010
+  N-ước!
+• BATTLE_F-TRICK_SPIRYTUS_000
+  Anh thích cảm giác hồi hộp, phải không?
+• BATTLE_F-TRICK_SPIRYTUS_010
+  Mở cửa Địa Ngục ra!
+• BATTLE_F-TRICK_SEVEN_000
+  Anh thích làm điều xấu, phải không?
+• BATTLE_F-TRICK_SEVEN_010
+  Eloim, Essaim!
+• BATTLE_F-TRICK_ASTARQUIL_000
+  Hãy tận hưởng từng giọt của em!
+• BATTLE_F-TRICK_ASTARQUIL_010
+  Hãy làm cho nhau cảm thấy tốt hơn nữa, được chứ?
+• BATTLE_F-TRICK_CHAOS_000
+  Em phá anh tan nát luôn!
+• BATTLE_F-TRICK_CHAOS_010
+  Cứ một kiểu mãi thì chán chết, đúng không?
+• BATTLE_F-TRICK_SUDDENDEATH_000
+  Đánh cược sinh tử? Ở đây uống là chết!
+• BATTLE_F-TRICK_SUDDENDEATH_010
+  Uống như thể mạng anh nằm trong ly ấy. Chết luôn cũng được!
+• BATTLE_F-TRICK_FOG_000
+  Hãy bay cao một chút, được không?
+• BATTLE_F-TRICK_FOG_010
+  Đầu óc mụ mị? Cứ uống là tan hết!
+• BATTLE_F-TRICK_ARMAGEDDON_000
+  Cuộc chiến cuối cùng giữa Thiên Đường và Địa Ngục!
+• BATTLE_F-TRICK_ARMAGEDDON_010
+  Tất cả hoặc không có gì!
+• BATTLE_F-TRICK_LIMIT_000
+  Anh thích bị trói, đúng không?
+• BATTLE_F-TRICK_LIMIT_010
+  Để em trói anh lại nhé?
+• BATTLE_F-TRICK_DECREE_000
+  Em làm luật ở đây!
+• BATTLE_F-TRICK_DECREE_010
+  Anh chưa đủ say, phải không?
+• BATTLE_F-TRICK_LAST_000
+  Cạn ly lần cuối!
+• BATTLE_F-TRICK_LAST_010
+  Hãy tận hưởng từng ngụm!
+• BATTLE_F-TRICK_TRIPLE_000
+  Anh thích mạnh mẽ, đúng không?!
+• BATTLE_F-TRICK_TRIPLE_010
+  Mình vui gấp ba lần nhé!
+• BATTLE_F-TRICK_HANGOVER_000
+  Cơn say là gia vị của niềm vui!
+• BATTLE_F-TRICK_HANGOVER_010
+  Không có thử thách nào anh không vượt qua được!
+• BATTLE_F-TRICK_BLIND_000
+  Không nhìn thấy gì mới kích thích chứ.
+• BATTLE_F-TRICK_BLIND_010
+  Chúc anh chơi vui với cái bịt mắt.
+• BATTLE_F-TRICK_BLESS_000
+  Chúc anh một cái chết khỏe khoắn, cục cưng nhé.
+• BATTLE_F-TRICK_BLESS_010
+  Lời cầu nguyện của nữ thần, dành riêng cho anh.
+• BATTLE_F-TRICK_NG_000
+  Không, không, không. Em không cho phép đâu.
+• BATTLE_F-TRICK_NG_010
+  Không được nghịch ngợm, được chưa?
+• BATTLE_F-TRICK_TAX_000
+  Phản bội phải trả giá đấy.
+• BATTLE_F-TRICK_TAX_010
+  Ngay cả ở Địa Ngục, tiền vẫn nói được nhiều điều.
+• BATTLE_F-TRICK_COMBO_000
+  Em sẽ cho anh thấy một con quỷ có thể làm được gì!
+• BATTLE_F-TRICK_COMBO_010
+  Nếm thử chút lòng hiếu khách của Địa Ngục đi!
+• BATTLE_F-TRICK_COMBO_020
+  Cứ tham lam đi, anh yêu!
+• BATTLE_F-TRICK_COMBO_030
+  Cứ mạnh tay hơn nữa đi!
+• BATTLE_F-TRICK_COMBO_040
+  Em sẽ hành anh cho biết tay!
+• BATTLE_F-TRICK_COMBO_050
+  Chơi đùa mới chỉ bắt đầu thôi!
+• BATTLE_F-TRICK_COMBO_060
+  Chưa được kết thúc đâu đấy!
+• BATTLE_F-TRICK_COMBO_070
+  Em sẽ làm nó còn thô bạo hơn nữa!
+• BATTLE_F-TRICK_COMBO_080
+  Để đêm nay trở thành một đêm đáng nhớ!
+• BATTLE_F-TRICK_COMBO_090
+  Hãy tan chảy bên nhau đi!
+• BATTLE_WIN_PHASE000_000
+  Ọeeee…
+• BATTLE_WIN_PHASE000_010
+  Ựaaaa…
+• BATTLE_WIN_PHASE000_020
+  Ọeẹẹ…
+• BATTLE_WIN_PHASE010_000
+  Ọe!
+• BATTLE_WIN_PHASE010_010
+  Quá sức rồi!
+• BATTLE_WIN_PHASE010_020
+  Ựp!
+• BATTLE_WIN_PHASE010_030
+  Em chịu thua…
+• BATTLE_WIN_PHASE010_040
+  Ưưư!
+• BATTLE_WIN_PHASE040_000
+  Ááá!
+• BATTLE_WIN_PHASE040_010
+  Không!
+• BATTLE_TRICK_CHECK_000
+  Đốt.
+• BATTLE_TRICK_CHECK_010
+  Cháy đẹp quá, phải không?
+• BATTLE_TRICK_CHECK_020
+  LỬA.
+• BATTLE_TRICK_CHECK_030
+  CHÁY!
+• BATTLE_TRICK_TWOHAND_000
+  Ai đó tham lam ghê.
+• BATTLE_TRICK_TWOHAND_010
+  Yêu em bằng cả hai tay.
+• BATTLE_TRICK_TWOHAND_020
+  Đừng giữ lại...
+• BATTLE_TRICK_TWOHAND_030
+  Muốn thêm. Nhiều lắm.
+• BATTLE_TRICK_COOLDOWN_000
+  Cảm thấy tốt hơn rồi chứ?
+• BATTLE_TRICK_COOLDOWN_010
+  Nhìn xem nôn được bao nhiêu rồi kìa.
+• BATTLE_TRICK_COOLDOWN_020
+  Anh lại hưng phấn lên rồi.
+• BATTLE_TRICK_COOLDOWN_030
+  Anh có thể tiếp tục được nữa chứ?
+• BATTLE_TRICK_BREAKTHROUGH_000
+  Em thích mạnh bạo cơ.
+• BATTLE_TRICK_BREAKTHROUGH_010
+  Mạnh nữa đi.
+• BATTLE_TRICK_BREAKTHROUGH_020
+  Đừng có nhẹ tay với em.
+• BATTLE_TRICK_BREAKTHROUGH_030
+  Phá em tan nát đi.
+• BATTLE_TRICK_DEMONBLESSING_000
+  Làm em hư thêm nữa đi.
+• BATTLE_TRICK_DEMONBLESSING_010
+  Nào, sa sâu thêm chút nữa.
+• BATTLE_TRICK_DEMONBLESSING_020
+  Hi hi. Hư quá, hư ghê!
+• BATTLE_TRICK_DEMONBLESSING_030
+  Giờ thì hết đường quay đầu rồi.
+• BATTLE_TRICK_HEAVENHELL_000
+  Để mọi thứ phụ thuộc vào các vị thần ư?
+• BATTLE_TRICK_HEAVENHELL_010
+  Lời cầu nguyện của anh đã tới được chưa?
+• BATTLE_TRICK_HEAVENHELL_020
+  Bậy bạ mà lại thấy thoải mái, phải không?
+• BATTLE_TRICK_HEAVENHELL_030
+  Các vị thần thật dễ dãi.
+• BATTLE_TRICK_MADNESSBELL_000
+  Em đang cảm thấy kỳ lạ...
+• BATTLE_TRICK_MADNESSBELL_010
+  Em có thể sẽ sụp đổ...
+• BATTLE_TRICK_MADNESSBELL_020
+  Đầu em đang tan chảy...
+• BATTLE_TRICK_MADNESSBELL_030
+  Não em đang hóa thành bột mất rồi...
+• BATTLE_TRICK_PUKEYKISS_000
+  Cục cưng…?
+• BATTLE_TRICK_PUKEYKISS_001
+  Hả?! K-Khoan… hôn á?!
+• BATTLE_TRICK_PUKEYKISS_010
+  Anh buồn nôn à…?
+• BATTLE_TRICK_PUKEYKISS_011
+  Hả?! K-Khoan, ở đây á?!
+• BATTLE_TRICK_PUKEYKISS_020
+  Cục cưng…?
+• BATTLE_TRICK_PUKEYKISS_021
+  Hả?! K-Khoan, mắt anh… Anh làm em sợ đấy!
+• BATTLE_TRICK_PUKEYKISS_030
+  Anh sắp… ra rồi à?
+• BATTLE_TRICK_PUKEYKISS_031
+  Gì cơ? Hả… đừng chỗ đó… không!
+• BATTLE_TRICK_RESETSHOT_000
+  Có ý tưởng nào lóe lên không?
+• BATTLE_TRICK_RESETSHOT_010
+  Cú đó có ăn thua không?
+• BATTLE_TRICK_RESETSHOT_020
+  Rút được lá ngon chứ?
+• BATTLE_TRICK_RESETSHOT_030
+  Có làm cho anh choáng váng không?
+• BATTLE_TRICK_DOPING_000
+  Vào hết chưa?
+• BATTLE_TRICK_DOPING_010
+  Lại nghịch nó nữa à?
+• BATTLE_TRICK_DOPING_020
+  Cơ thể anh nhớ rồi, đúng không?
+• BATTLE_TRICK_DOPING_030
+  Đúng kiểu lột xác ma quỷ!
+• BATTLE_DRAW_000
+  Kết thúc cụt hứng thật đấy, cục cưng à…
+  Mình làm hiệp nữa nhé?
+• BATTLE_DRAW_010
+  Hi hi. Hòa à… Hai đứa mình hòa thuận quá nhỉ.
+  Anh chơi với em thêm lần nữa chứ?
+• BATTLE_DRAW_020
+  Kết thúc thế này thì cả hai đều chưa đã…
+  Lần sau em hứa sẽ cho anh ra.
+• BATTLE_DRAW_030
+  Hòa…?
+  Làm lại. Lần này phải phân thắng thua cho ra trò.
+• BATTLE_DRAW_040
+  Không. Không, không, không, không…
+  Mình làm tiếp, cục cưng à…
+
+======================================================================
+[Trophy] Thành tích
+======================================================================
+• TROPHY_01_NAME
+  Ly đầu tiên
+• TROPHY_01_TEXT
+  Lần đầu của anh, em lấy mất rồi đấy, cục cưng.
+• TROPHY_02_NAME
+  Nôn
+• TROPHY_02_TEXT
+  Ọeeee…
+• TROPHY_03_NAME
+  Mánh say
+• TROPHY_03_TEXT
+  Em cho phép anh chơi kiểu gì cũng được.
+• TROPHY_04_NAME
+  Nước
+• TROPHY_04_TEXT
+  Chẳng có gì ghi trên đó cả!
+  Cục cưng ơi, ly này nhạt toẹt!
+• TROPHY_05_NAME
+  PERDITION
+• TROPHY_05_TEXT
+  Giờ mình bên nhau mãi rồi, nhỉ?
+• TROPHY_06_NAME
+  LUSSURIA
+• TROPHY_06_TEXT
+  Anh say em hơi quá rồi đấy, nhỉ?
+• TROPHY_07_NAME
+  RIVEDER LE STELLE
+• TROPHY_07_TEXT
+  Địa Ngục đang chờ anh.
+• TROPHY_08_NAME
+  Tôi đồng ý
+• TROPHY_08_TEXT
+  Em sẽ khử trùng anh thật kỹ bằng tình yêu của em.
+• TROPHY_09_NAME
+  CỤC CƯNG ĐÃ CHẾT
+• TROPHY_09_TEXT
+  ...A-anh ơi, có phải em đã cho anh uống quá nhiều không...?
+• TROPHY_10_NAME
+  TỰ Ô UẾ
+• TROPHY_10_TEXT
+  Tự "xả" một mình kiểu đó kém sang lắm, biết không?
+• TROPHY_11_NAME
+  CHIẾC HỘP PANDORA
+• TROPHY_11_TEXT
+  Cứ chết đi rồi quên hết mọi chuyện.
+• TROPHY_12_NAME
+  NHÌN ĐI, ĐỊA NGỤC Ở TRONG ANH
+• TROPHY_12_TEXT
+  Thứ anh cần là Địa Ngục.
+• TROPHY_13_NAME
+  NỮ THẦN TRỞ LẠI
+• TROPHY_13_TEXT
+  Tạm biệt nhé.
+• TROPHY_14_NAME
+  THIÊN ĐƯỜNG ĐÃ MẤT
+• TROPHY_14_TEXT
+  Mình ở bên nhau
+  vĩnh viễn, mãi mãi nhé.
+• TROPHY_15_NAME
+  Lucifabsinthe
+• TROPHY_15_TEXT
+  Thiên Đường hay Địa Ngục, tất cả đều do anh yêu quyết định.
+• TROPHY_16_NAME
+  Mammotreau
+• TROPHY_16_TEXT
+  Anh bắt đầu thèm thứ gì đó kích thích hơn rồi, phải không?
+• TROPHY_17_NAME
+  Asmoretto
+• TROPHY_17_TEXT
+  Yêu có thể tha thứ cho mọi tội lỗi, anh biết chứ.
+• TROPHY_18_NAME
+  Leviavit
+• TROPHY_18_TEXT
+  Nôn ra hết đi và cảm thấy nhẹ nhõm hơn, được chứ?
+• TROPHY_19_NAME
+  Beelzebourbon
+• TROPHY_19_TEXT
+  Giờ cơ thể anh chịu hết nổi sự nhàm chán rồi, phải không?
+• TROPHY_20_NAME
+  Satavodka
+• TROPHY_20_TEXT
+  Anh yêu, anh có thể trút hết mọi bực tức của mình lên em.
+• TROPHY_21_NAME
+  Belphemead
+• TROPHY_21_TEXT
+  Anh cứ giao hết mọi thứ cho em, được chứ?
+• TROPHY_22_NAME
+  Hellspirytus
+• TROPHY_22_TEXT
+  Haha... Em chỉ mong sớm "tiễn" anh đi thôi.
+• TROPHY_23_NAME
+  Astaquila
+• TROPHY_23_TEXT
+  Anh đã chuốc em say, vậy anh phải chịu trách nhiệm.
+• TROPHY_24_NAME
+  Ly đính hôn
+• TROPHY_24_TEXT
+  Em thề sẽ sánh vai cùng anh yêu nâng ly đến tận cùng thời gian.
+• TROPHY_25_NAME
+  Cơn say không tốt
+• TROPHY_25_TEXT
+  Khó chịu lắm phải không? Đau không?
+  Anh cứ chết đi là sẽ được yên.
+• TROPHY_26_NAME
+  Nụ hôn ọe
+• TROPHY_26_TEXT
+  K-Khoan... hôn á...?!
+• TROPHY_27_NAME
+  Người tình một đêm
+• TROPHY_27_TEXT
+  Anh có mơ thấy gì đẹp không?
+• TROPHY_28_NAME
+  99
+• TROPHY_28_TEXT
+  Chiếc này...
+  Thật sự là cấm kỵ phải không...?
+• TROPHY_29_NAME
+  Chìa khóa bạc
+• TROPHY_29_TEXT
+  Chìa khóa tội lỗi.
+  Mở và đóng Địa Ngục.
+• TROPHY_30_NAME
+  Chìa khóa vàng
+• TROPHY_30_TEXT
+  Chìa khóa Xá tội.
+  Mở và đóng Địa Ngục.
+• TROPHY_31_NAME
+  Mảnh Nữ Thần
+• TROPHY_31_TEXT
+  Chìa khóa của Mẹ.
+  Phong ấn ác quỷ và giải phóng Nữ Thần.
+• TROPHY_32_NAME
+  Thỏ con
+• TROPHY_32_TEXT
+  Hử?
+  Thứ này ở đây từ bao giờ thế?
+• TROPHY_33_NAME
+  COCYTUS
+• TROPHY_33_TEXT
+  Nôn hết ra đi.
+• TROPHY_34_NAME
+  MÊ SẢNG
+• TROPHY_34_TEXT
+  Này, đây mới là nơi mà Địa Ngục thực sự bắt đầu đấy.
+• TROPHY_35_NAME
+  Sạch túi
+• TROPHY_35_TEXT
+  Thật buồn, nhưng...
+  ngay cả ở Địa Ngục, tiền vẫn nói được chuyện.
+
+======================================================================
+[Item] Vật phẩm
+======================================================================
+• SYS_00KEY_01_00
+  Chìa khóa bạc
+• SYS_00KEY_01_01
+  Chìa khóa Tội lỗi. Dùng để mở và khóa Địa Ngục.
+• SYS_00KEY_02_00
+  Chìa khóa vàng
+• SYS_00KEY_02_01
+  Chìa khóa Xá tội. Dùng để mở và khóa Địa Ngục.
+• SYS_00KEY_03_00
+  Mảnh Nữ Thần
+• SYS_00KEY_03_01
+  Chìa khóa của Mẹ. Phong ấn ác quỷ và giải phóng Nữ Thần.
+• SYS_MEMO_000_TITLE
+  Ghi chép của ai đó
+• SYS_MEMO_000_TEXT
+  Của ai đó. Cũng có thể là của chính tôi.
+  Gửi linh hồn đã đến Pandemonium và đang đọc mẩu giấy này:
+  Tôi để lại ở đây những điều tôi tìm ra, cũng là những điều chúng ta tìm ra.
+  Tôi chỉ mong lần này bạn thoát được khỏi Địa Ngục.
+• SYS_MEMO_010_TITLE
+  Cánh cửa
+• SYS_MEMO_010_TEXT
+  Cửa ra vào của quán bar bị khóa từ bên trong.
+  Vàng và bạc.
+  Tìm đủ hai chìa khóa là bạn có thể ra ngoài.
+• SYS_MEMO_020_TITLE
+  Thỏ con
+• SYS_MEMO_020_TEXT
+  Một con thỏ đen.
+  Vì nó ở Pandemonium nên có lẽ nó là quỷ.
+  Nhưng có là quỷ gì đi nữa thì vẫn là một con thỏ.
+  
+  Hình như nó đặc biệt thích rượu Địa Ngục.
+  Nếu có kiếp sau, tôi muốn được bé xíu và dễ thương như nó.
+• SYS_MEMO_030_TITLE
+  Nhà vệ sinh
+• SYS_MEMO_030_TEXT
+  Cửa phía sau dẫn đến nhà vệ sinh.
+  Bạn phải đi xuống một cầu thang dốc.
+  Dĩ nhiên, lúc quay về lại phải leo lên đúng cầu thang đó.
+  
+  Uống quá sức thì có khi hụt chân mà chết.
+• SYS_MEMO_040_TITLE
+  Femme Soule
+• SYS_MEMO_040_TEXT
+  Ác quỷ rượu.
+  Cô ta khiến những người phàm đến Pandemonium uống rượu Địa Ngục rồi nôn cả linh hồn ra.
+  Để trói linh hồn họ vào Địa Ngục.
+  Để giải thoát họ khỏi nỗi đau khi sống ngoài đời.
+• SYS_MEMO_050_TITLE
+  Cục cưng
+• SYS_MEMO_050_TEXT
+  Linh hồn đặc biệt mà Femme Soule vẫn luôn tìm kiếm.
+  Nghe nói số phận đã buộc chặt hai người vào nhau.
+  
+  Nếu người đó là bạn, tôi thấy thương cho bạn.
+  Cô ta sẽ chẳng bao giờ buông tha bạn đâu.
+• SYS_MEMO_060_TITLE
+  Pandemonium
+• SYS_MEMO_060_TEXT
+  Rượu là quỷ. Vậy quán bar này là nơi quỷ tụ họp. Pandemonium.
+  Một nơi để uống say rồi nôn hết mọi thứ, kể cả linh hồn.
+  Ở đây chẳng có tuyệt vọng. Cũng chẳng có tương lai.
+• SYS_MEMO_070_TITLE
+  Linh hồn
+• SYS_MEMO_070_TEXT
+  Những linh hồn đến quán bar này đều muốn thoát khỏi hiện thực.
+  Đau đớn, đói khát, nghèo túng, đố kỵ, xung đột, chán chường.
+  Một khoảng trống không gì lấp đầy được. Chỉ có rượu mới làm nó tê đi.
+  Đó là nỗi đau họ mang theo.
+  
+  Hẳn bạn hiểu. Bạn cũng là một trong số họ.
+• SYS_MEMO_080_TITLE
+  Địa Ngục
+• SYS_MEMO_080_TEXT
+  Địa Ngục ở trong đầu bạn. Pandemonium cũng vậy.
+  Thế nên chẳng ai thoát được khỏi Địa Ngục.
+  
+  Cách duy nhất là khóa Địa Ngục lại bên trong mình.
+  Bởi vậy, chìa khóa chỉ tồn tại trong chính bạn.
+• SYS_MEMO_090_TITLE
+  Những bức họa
+• SYS_MEMO_090_TEXT
+  Pandemonium có vô số tranh.
+  Hầu hết đều vẽ về rượu.
+  
+  Riêng ba bức nọ thì khác.
+• SYS_MEMO_100_TITLE
+  Linh hồn bị nguyền
+• SYS_MEMO_100_TEXT
+  Những linh hồn mà ngay cả Địa Ngục cũng không cứu nổi.
+  
+  Đổi lấy sức mạnh, linh hồn bạn sẽ bị gặm nhấm dần.
+• SYS_MEMO_110_TITLE
+  Chìa khóa
+• SYS_MEMO_110_TEXT
+  Muốn mở cửa thì cần hai chìa khóa.
+  Muốn khóa Địa Ngục thì cần ba.
+  
+  Femme Soule đã nói thế, nhưng tôi không biết cô ta có ý gì.
+• SYS_MEMO_120_TITLE
+  Bí mật của Femme Soule
+• SYS_MEMO_120_TEXT
+  Hình như Femme Soule giấu bí mật trong căn phòng sau quầy bar.
+  
+  Nếu bạn chuốc cho cô ta say quá mức...
+  Nếu bạn là người cô ta gọi là cục cưng...
+  
+  Có thể bạn sẽ tìm được cơ hội vào căn phòng đó.
+• SYS_MEMO_130_TITLE
+  Lời nhắn của Femme Soule
+• SYS_MEMO_130_TEXT
+  Chào buổi sáng, cục cưng.
+  Anh đã có một giấc mơ đẹp, phải không?
+• SYS_MEMO_140_TITLE
+  Mảnh Nữ Thần
+• SYS_MEMO_140_TEXT
+  Sức mạnh của cô ấy thuở còn là nữ thần.
+  Nó ngủ sâu bên trong Femme Soule.
+  
+  Chìa khóa thứ ba, dùng để phong ấn sức mạnh ác quỷ của cô ấy.
+  Chỉ sức mạnh Dục vọng mới khiến cô ấy nôn nó ra.
+• SYS_MEMO_150_TITLE
+  Linh hồn Dục vọng
+• SYS_MEMO_150_TEXT
+  Cuộc hẹn bí mật với Femme Soule đã mở khóa Linh hồn Dục vọng.
+  Từ giờ, Linh hồn Dục vọng sẽ xuất hiện khi khám phá, trừ khi bạn đặt lại dữ liệu lưu.
+
+======================================================================
+[Past] Quá khứ
+======================================================================
+• PAST_000_000
+  Con người thật đáng thương.
+• PAST_000_010
+  Họ sinh ra trong bất công, chịu đựng bất công, và kết thúc bằng cái chết bất công.
+  Đó là thực tại của họ.
+• PAST_000_020
+  Ngay cả khi vùng vẫy với thực tại, họ cũng mục rữa trong tuyệt vọng và quên lãng.
+  Cuối cùng, họ nguyền rủa thực tại và tìm kiếm ơn cứu rỗi từ một con quỷ.
+  Dẫu chỉ một khoảnh khắc an ủi, họ cũng phải đánh đổi bằng linh hồn mình.
+• PAST_000_030
+  —Chọn sự sống ư?
+  —Giá của tội lỗi là cái chết?
+  —Chống lại ác quỷ ư?
+• PAST_000_040
+  Công lý được rao giảng khắp nơi.
+  Nhưng có những linh hồn mà công lý không sao cứu vãn nổi.
+• PAST_000_050
+  Con người sinh ra hai lần.
+  Lần đầu là để tồn tại, lần thứ hai mới là để sống.
+• PAST_000_060
+  Vậy chỉ tồn tại thôi vẫn chưa đủ sao?
+  Kể cả khi điều đó nghĩa là khước từ cuộc sống công chính mà rơi xuống Địa Ngục?
+• PAST_000_070
+  Tôi là một con quỷ.
+  Nhưng có những linh hồn mà chỉ tôi mới có thể cứu vãn.
+• PAST_000_080
+  Không phải sao, cục cưng?
+• PAST_010_000
+  Con người thật khó hiểu.
+• PAST_010_010
+  Họ sinh nở không lý do, cầu nguyện không lý do, và chửi bới không lý do.
+  Đó là niềm tin của họ.
+• PAST_010_020
+  Niềm hy vọng của con người đã sinh ra tôi.
+  Nhưng hy vọng thối rữa thành tuyệt vọng.
+• PAST_010_030
+  Lời chúc phúc trở thành lời nguyền,
+  và niềm tin vào tôi trở thành điều cấm kỵ.
+• PAST_010_040
+  Sự sinh sản, tình yêu, cuộc sống.
+  Sức mạnh của sự thờ phượng và ngợi ca đã thối rữa và bay hơi.
+• PAST_010_050
+  Độ say, ước mơ, cái chết.
+  Chỉ có sức mạnh của dục vọng và cám dỗ trần gian mới được tinh luyện.
+• PAST_010_060
+  Ánh sáng từng mang trái ngọt đến những bàn tay chìa ra
+  đã chìm vào bóng tối, để rồi thối rữa chính những bàn tay ấy.
+• PAST_010_070
+  Vui sướng và lời ca ngợi từng bao quanh tôi
+  đã trở thành sự điên rồ vô tận và sự khinh miệt.
+• PAST_010_080
+  Đấng ■■ từng giúp con người phát đạt nhờ ơn phúc sinh sôi đã biến mất.
+  Chỉ còn lại bản chất quỷ dữ, làm ô uế họ bằng niềm vui của cơn say.
+• PAST_010_090
+  Tôi không còn là ■■ nữa.
+  Tôi chỉ còn là một con quỷ tầm thường.
+• PAST_020_000
+  Con người thật đẹp.
+• PAST_020_010
+  Sinh ra yếu đuối, họ sống bằng tất cả sức lực và yêu bằng cả trái tim.
+  Đó là bản chất của linh hồn họ.
+• PAST_020_020
+  Lòng thờ phụng những linh hồn đẹp ấy đã sinh ra tôi.
+  Vậy hãy để tôi đáp lại ước nguyện của họ bằng sự sung túc.
+• PAST_020_030
+  Lời chúc cho những lời cầu nguyện.
+  Hiệu ứng kỳ diệu cho lòng tin.
+• PAST_020_040
+  Sinh sản, tình yêu, sự sống.
+  Sức mạnh của lòng thờ phụng và ca ngợi đong đầy tôi.
+• PAST_020_050
+  Ánh sáng cho những bàn tay chìa ra.
+  Hoa trái cho mọi thứ những bàn tay ấy vun trồng.
+• PAST_020_060
+  Tôi là một nữ thần.
+  Sinh ra để yêu thương, nuôi dưỡng và mang lại sự phồn vinh cho con người.
+
+======================================================================
+[Event] Sự kiện
+======================================================================
+• EVE_000_000
+  Ôi, em vui quá, cục cưng ơi!
+  Em đợi anh lâu, lâu lắm rồi!
+• EVE_000_010
+  Em yêu anh. Yêu anh chết đi được. Mê anh phát điên.
+  Em sẽ không để anh về đâu. Mình ở bên nhau mãi nhé?
+• EVE_000_020
+  Lối này.
+• EVE_000_030
+  Em là Femme Soule.
+  Ác quỷ rượu, số phận buộc chặt với anh từ kiếp nào rồi, cục cưng.
+• EVE_000_040
+  Hi hi. Đây là quán bar, mà em lại là ác quỷ rượu.
+  Thế thì… mình cụng ly chứ?
+• EVE_000_050
+  Vì tình yêu và định mệnh.
+• EVE_000_060
+  Hả? Khoan, khoan, khoan.
+  Lạ nhỉ. Lạ chết đi được.
+• EVE_000_070
+  Người phàm bình thường
+  thì đã chết ngắc rồi chứ!
+• EVE_000_080
+  Rượu Địa Ngục mà anh uống tỉnh bơ… Cục cưng à,
+  anh hư hỏng thật đấy. Mấy trò khoái lạc này đâu có lạ gì với anh, nhỉ?
+• EVE_000_090
+  Mà đừng lo, em sẽ đưa anh tới đó.
+  Bảo đảm sướng mê ly!
+• EVE_000_100
+  Uống say bằng rượu Địa Ngục, chìm nghỉm trong đó,
+  rồi nôn hết ra…
+• EVE_000_110
+  Chết nhé? Chết vì em đi. Nào, mình chết quách đi.
+  Thế là anh được ở bên em mãi, thấy chưa?
+• EVE_000_CHOISE_000
+  Được.
+• EVE_000_CHOISE_010
+  Không đời nào.
+• EVE_000_120
+  A… em vui quá…
+  Cứ để em lo. Em sẽ đưa anh tới bến.
+• EVE_000_130
+  Không, không. Em không thả anh đâu. Em không cho phép.
+  Định mệnh đã buộc anh với em rồi, cục cưng.
+• EVE_000_140
+  Con người sinh ra hai lần.
+  Lần đầu là để tồn tại, lần thứ hai mới là để sống.
+• EVE_000_150
+  Thế nên chết một lần thì có gì to tát, nhỉ?
+• EVE_010_000
+  Ư… Không… Em không chịu nổi…
+  Em…
+• EVE_010_010
+  Ọe…
+• EVE_010_020
+  Ựa… Ựa… ỌEEEE!
+• EVE_010_030
+  Ác quỷ như em mà cũng thua thật à.
+  Đúng là cục cưng của em. Anh giỏi thật… Ựp!
+• EVE_010_040
+  Nhưng anh tưởng
+  mọi chuyện kết thúc ở đây thật à?
+• EVE_010_050
+  Cuộc chơi còn dài dài, cục cưng à…
+  Mãi mãi… đến khi anh chết…
+• EVE_010_060
+  Lần sau mình làm một ván cho phê hơn nhé?
+• EVE_010_070
+  Thèm thêm thì đến tìm em.
+• EVE_END01_000
+  Hi hi… Ha ha ha!
+  Buông ra! Nào, buông đi!
+• EVE_END01_010
+  A… cục cưng ơi. Cục cưng, cục cưng à.
+  Giờ anh là của em rồi.
+• EVE_END01_020
+  Anh không cần ước mình chết nữa đâu.
+  Anh chết rồi mà.
+• EVE_END01_030
+  Anh cũng khỏi ước mình biến mất.
+  Em không cho đâu.
+• EVE_END01_040
+  Địa Ngục đầy những nỗi đau không bao giờ dứt.
+• EVE_END01_050
+  Dỗ dành cho ngọt hay quất cho đau điếng… suy cho cùng cũng chỉ là kéo dài nỗi đau ấy thôi.
+• EVE_END01_060
+  Nếu là hai đứa mình,
+  thì cùng hưởng cái đau ngọt lịm đó được mà, nhỉ?
+• EVE_021_000
+  Gì đây…? Em vừa thắng à?
+• EVE_021_010
+  Tới giới hạn rồi à? Muốn ra rồi? Hết chịu nổi nữa hả?
+  Được thôi. Cứ xả hết ra, đến giọt cuối cùng nhé?
+• EVE_021_020
+  Vẫn chưa xả hết à?
+  Đúng là cục cưng của em.
+• EVE_021_030
+  Nhưng đừng lo. Bao nhiêu hiệp em cũng chơi,
+  đến khi nào anh sướng thì thôi.
+• EVE_021_040
+  Cho đến tận ly cuối cùng,
+  mình cứ chơi cho thót tim đi.
+• EVE_022_000
+  Gì cơ? Đã sắp ra rồi à?
+• EVE_022_010
+  Nhưng…
+  anh đã thấy đã đâu, đúng không?
+• EVE_022_020
+  Cục cưng quay lại rồi à.
+  Lại muốn làm với em nữa rồi sao?
+• EVE_022_030
+  Cứ yên tâm, cục cưng. Đêm nay em ở đây với anh
+  đến khi vắt anh khô kiệt mới thôi.
+• EVE_023_000
+  A ha ha ha! Em thắng rồi!
+• EVE_023_010
+  Gì đây…? Tới giới hạn rồi à?
+  Đau không? Muốn xả hết cho nhẹ người không?
+• EVE_023_020
+  Hi hi, được thôi. Em cho anh ra đấy.
+• EVE_023_030
+  Hi hi. Anh quay lại rồi.
+• EVE_023_040
+  Đúng là cục cưng của em.
+  Trông anh sẵn sàng làm tiếp rồi đấy.
+• EVE_023_050
+  Anh vẫn chơi tiếp được mà, đúng không?
+  Đêm nay anh chưa ra thì em chưa thả đâu, cục cưng à.
+• EVE_030_000
+  Ồ? Chà, chà, chà…
+  Thì ra anh đi kiếm được một cái chìa khóa…
+• EVE_030_010
+  Một cái chìa rẻ rách
+  thì làm gì được em chứ…
+• EVE_030_020
+  Nhưng… nhưng mà,
+  anh vẫn là cục cưng của em. Anh là của em, đúng không?
+• EVE_030_030
+  Anh uống rượu ở Địa Ngục vì anh ghét hiện thực,
+  vì anh khổ sở, vì anh muốn chạy trốn.
+• EVE_030_040
+  Vậy thì mình cụng ly thế này vẫn chưa đủ đâu.
+  Anh còn muốn nếm thêm Địa Ngục cùng em chứ gì?
+• EVE_030_045
+  Cụng ly nữa nào!
+• EVE_030_050
+  A, cục cưng ơi. Em vui quá!
+  Em có món đặc biệt của Địa Ngục dành riêng cho anh!
+• EVE_030_055
+  Tôi uống đủ rồi.
+• EVE_030_060
+  Đồ nói dối. Anh biết là anh vui hơn
+  khi ở Địa Ngục với em, hơn là ngoài thực tại.
+• EVE_040_000
+  Em để ý rồi, cục cưng.
+  Linh hồn anh đang mạnh dần lên, vững chãi hơn.
+• EVE_040_010
+  Vậy thì, anh thấy...
+• EVE_040_020
+  Cho em buông thả một chút nhé, cục cưng?
+  Miễn sao anh hoàn toàn hài lòng.
+• EVE_040_030
+  Suy cho cùng, anh chỉ còn một đêm cuối cùng.
+  Vậy thì mình nên tận hưởng nó cho thật hoành tráng.
+• EVE_050_000
+  Vậy nên anh cũng tìm thấy Chìa khóa Vàng rồi phải không...
+• EVE_050_010
+  Cục cưng, chìa khóa có phải là thứ mở ra số phận anh không?
+  Hay có lẽ là thứ đóng kín nó lại?
+• EVE_050_013
+  Thứ mở ra nó
+• EVE_050_015
+  Thứ đóng kín nó lại
+• EVE_050_020
+  Không.
+  Số phận anh không thể mở ra hay đóng kín được, cục cưng.
+• EVE_050_030
+  Vì số phận của anh là ở lại nơi này, trong Địa Ngục,
+  bên em, mãi mãi.
+• EVE_060_000
+  Cục cưng. Anh có muốn tiếp tục không?
+  Hay có điều gì khác đang trong đầu anh?
+• EVE_060_005
+  Tôi muốn chơi với Femme.
+• EVE_060_010
+  Ahhh... Đó là cục cưng của em.
+  Nhưng... Rồi... Vâng!
+• EVE_060_020
+  Anh không cần cái chìa khóa này đâu, phải không?
+• EVE_060_025
+  Tôi muốn lấy chìa khóa đó.
+• EVE_060_030
+  Hử? Sai rồi. Sai, sai, sai.
+  Anh phải ở Địa Ngục bên em mãi mãi, cục cưng.
+• EVE_060_040
+  Em sẽ không để anh rời khỏi đây còn sống đâu.
+• EVE_060_050
+  Hehe. Haha. Ahahahaha.
+  Chìa khóa của anh... em đã nuốt trọn mất rồi.
+• EVE_070_000
+  Cục cưng. cục cưng. cục cưng. cục cưng. cục cưng!
+  Em sẽ làm anh vui. Em sẽ cứu anh. Vậy...
+• EVE_070_010
+  Hãy vui vẻ bên nhau trong một Địa Ngục riêng của chúng ta.
+• EVE_080_000
+  Ư... Lần này em nghĩ em uống hơi quá nhiều.
+  Em sẽ ở phòng sau, gọi em khi anh sẵn sàng nhé...
+• EVE_090_000
+  Hửửử? Cục cưng vào phòng em rồi à?
+• EVE_090_010
+  Chờ đã, có thể nào... Em đang mơ không?
+• EVE_090_020
+  Nhưng nếu đây là giấc mơ,
+  em có thể làm bất cứ điều gì mình muốn, phải không?
+• EVE_090_030
+  ...
+• EVE_090_035
+  Hì hì!
+  Anh đã phạm tội Dục vọng rồi đấy, cục cưng...
+• EVE_090_033
+  Quay lại quầy bar
+• EVE_090_036
+  Ở lại đây một chút nữa đi
+• EVE_090_040
+  Anh yêu, đêm qua anh có mơ thấy điều gì đẹp không?
+• EVE_090_050
+  Chỉ là đừng say quá trong giấc mơ mà lạc mất chính mình, được chứ?
+  Có khi anh sẽ chẳng bao giờ tỉnh lại được...
+• EVE_090_060
+  Cẩn thận đừng chết đuối trong giấc mơ, được chứ?
+• EVE_100_000
+  Chào buổi sáng.
+• EVE_100_010
+  Hề hề. Em đã cảnh báo anh rồi, đúng không, anh yêu?
+• EVE_100_020
+  Anh đã chìm quá sâu trong giấc mơ và chết đuối ở đó.
+• EVE_100_030
+  Anh sẽ không bao giờ tỉnh lại từ giấc mơ này nữa.
+  Vì chúng ta sẽ ở bên nhau mãi mãi.
+• EVE_110_000
+  Ư... Không... Em không nhịn được nữa!
+• EVE_110_010
+  Urp... Bleeurgh...
+• EVE_110_020
+  Em thua rồi...
+• EVE_110_030
+  ...Này anh yêu, anh nhận ra rồi phải không?
+  Rằng anh không thể hạnh phúc trong thực tại...
+• EVE_110_040
+  Anh cần cái Địa Ngục này, phải không?
+  Cảm giác được ở đây bên em...
+• EVE_120_000
+  Anh muốn tiếp tục, anh yêu?
+  Hay là muốn rời khỏi nơi này?
+• EVE_120_010
+  Được rồi, em sẽ không cản đường anh nữa.
+• EVE_120_020
+  Chỉ là, thực tại còn đáng sợ hơn cả Địa Ngục. Sống mà chịu đựng thế,
+  em nghĩ anh sẽ hạnh phúc hơn nếu ở bên em, hiểu chứ?
+• EVE_120_CHOICE_CONTINUE
+  Tôi muốn tiếp tục.
+• EVE_120_030
+  Hi hi. Đúng là cục cưng tuyệt vời của em.
+  Anh sẽ không hối hận đâu. Lần này rượu Địa Ngục tiễn anh đi thật đấy.
+• EVE_120_CHOICE_DOOR
+  Tôi muốn mở cánh cửa.
+• EVE_120_040
+  Hửm? Em hiểu rồi...
+  Thì cứ dùng chìa khóa này đi...
+• EVE_120_CHOICE_CLOSE
+  Tôi muốn đóng cửa Địa Ngục.
+• EVE_120_050
+  Ahaha. Ôi, người yêu của em...
+• EVE_120_060
+  Đó là điều duy nhất sẽ không bao giờ được tha thứ.
+• EVE_END02_000
+  Chào...
+• EVE_END02_010
+  Vô ích thôi, người yêu của em.
+• EVE_END02_020
+  Em là người duy nhất có thể khiến anh hạnh phúc.
+  Vậy...
+• EVE_END02_030
+  Anh sẽ quay lại đây. Em chắc chắn. Chắc chắn rồi.
+• EVE_END02_040
+  Vì thực tại thì tàn nhẫn và đau đớn hơn cả Địa Ngục.
+• EVE_END02_045
+  Tôi không thể thoát khỏi Địa Ngục này.
+  Lại nữa, lại nữa, tôi sẽ cứ quay về đây mãi.
+• EVE_END02_050
+  Con người có thể chết hai lần.
+• EVE_END02_060
+  Lần đầu là khi họ ngừng sống,
+  Lần thứ hai là khi họ không còn tồn tại.
+• EVE_END02_070
+  Anh yêu, nếu một ngày anh muốn ngừng sống,
+  Hãy đến gặp em bất cứ lúc nào.
+• EVE_END03_000
+  Hử. Khoan đã…
+  Anh có thật là cục cưng của em không?
+• EVE_END03_010
+  Em có thể cảm nhận được linh hồn của người khác...
+• EVE_END03_020
+  Tôi ở đây tôi ở đây tôi ở đây tôi ở đây tôi ở đây tôi ở đây.
+  Tôi ở đây tôi ở đây tôi ở đây tôi ở đây tôi ở đây tôi ở đây.
+• EVE_END03_030
+  Ồ, tuyệt.
+  Anh đã bị chiếm hữu bởi một linh hồn không thể cứu vãn...
+• EVE_END03_040
+  Thật tình, anh yêu à,
+  tham lam quá đà hóa ra cũng là vấn đề đấy, anh biết không...
+• EVE_END03_050
+  Ồ, vậy thì... chắc cũng chẳng thể làm gì hơn được.
+• EVE_END03_060
+  Em sẽ dùng tình yêu của em để khử trùng anh thật kỹ lưỡng.
+  Nhanh lên, tỉnh lại đi, được không?
+• EVE_END04_000
+  Ọeeee…
+• EVE_END04_010
+  Phù.
+• EVE_END04_020
+  Cục cưng ơi! Buổi sáng đẹp trời thì phải mở màn bằng một cú cụng ly chứ!
+• EVE_END05_000
+  Hả?! Anh đang đùa à, cục cưng?!
+• EVE_END05_010
+  D-Đúng là em đã cho anh uống quá nhiều...?
+• EVE_END06_000
+  Ồ! Cục cưng?!
+• EVE_END06_010
+  Em vui vì anh đã chết vì em, nhưng
+  đi một mình như thế này thì hơi buồn, biết không?
+• EVE_END07_000
+  Không, không, cục cưng.
+  Anh không thể đào bới bí mật của một cô gái mà không hỏi trước.
+• EVE_END07_010
+  Em không thể tha thứ cho điều đó, cục cưng. Ngay cả từ anh nữa.
+  Em thực sự không thể. Vậy...
+• EVE_END07_020
+  Sao anh không chết thử một lần nhỉ?
+• EVE_200_000
+  Anh không thể, cục cưng. Nếu Địa Ngục biến mất,
+  thì sẽ không còn nơi nào để anh được cứu.
+• EVE_200_010
+  Anh muốn trốn khỏi thực tại, phải không?
+  Cuộc sống chỉ quá khó khăn, đúng không?
+• EVE_200_020
+  Con người sinh ra hai lần.
+  Lần đầu là để tồn tại, lần thứ hai mới là để sống.
+• EVE_200_030
+  Vậy anh có nghĩ linh hồn anh chỉ cần tồn tại thôi là đủ không?
+  Anh đâu ngại chết rồi rơi xuống Địa Ngục, phải không?
+• EVE_200_040
+  Chỉ có Địa Ngục này mới có thể phủ nhận cuộc sống của anh,
+  và khẳng định riêng sự tồn tại của anh mà thôi.
+• EVE_200_050
+  Thế nên, dù có say khướt và ước cho Địa Ngục biến mất,
+  lựa chọn đó cũng chẳng cứu nổi linh hồn anh.
+• EVE_200_060
+  Em sẽ kéo anh xuống thật sự lần này, cục cưng.
+• EVE_200_070
+  Ọeeee.
+• EVE_200_080
+  Đây là thực tại của anh — thứ em đã nuốt vào.
+  Tất cả những gì linh hồn anh quên lãng nhờ rượu.
+• EVE_200_090
+  Những ký ức về một thực tại đau đớn hơn cả Địa Ngục.
+• EVE_200_100
+  Hee hee. Bây giờ anh hiểu tại sao anh cần Địa Ngục, phải không?
+• EVE_200_110
+  Linh hồn anh nhớ lại nỗi đau của thực tại.
+• EVE_END08_000
+  Ahh. Cục cưng của em à.
+  Được rồi, sẽ ổn thôi. Em hứa, sẽ ổn thôi.
+• EVE_END08_010
+  Sống hay chết—cái gì cũng không quan trọng.
+  Em chỉ muốn anh tồn tại.
+• EVE_END08_020
+  Đừng biến mất. Ở lại đây.
+  Đừng để em một mình.
+• EVE_END08_030
+  Em chỉ... muốn anh... ở đây.
+  Em không muốn linh hồn anh phai màu đi.
+• EVE_END08_040
+  Cục cưng. Vì em yêu anh.
+• EVE_END08_050
+  Quên hết về thực tại nhờ rượu Địa Ngục.
+  Chết đi và ở lại bên em trong Địa Ngục mãi mãi.
+• EVE_220_000_00
+  Nhưng linh hồn anh đã trở nên mạnh mẽ hơn nơi Địa Ngục.
+• EVE_220_000_01
+  Anh đã vượt qua mọi thử thách và giành được từng chiếc chìa khóa.
+• EVE_220_000_02
+  Một linh hồn tìm được niềm vui ngay giữa Địa Ngục thì còn gì để sợ nữa?
+• EVE_220_CHOICE_CONTINUE
+  Hấp thụ nỗi đau của thực tại
+• EVE_220_CHOICE_END08
+  Sợ nỗi đau của thực tại
+• EVE_220_000
+  Hử. Không thể nào. Tại sao chứ? Linh hồn của cậu lẽ ra
+  không bao giờ chịu đựng nổi ký ức về thực tại.
+• EVE_220_010
+  Cậu... Gồng gánh chịu đựng đến thế này...
+  Cậu đã trở nên hơi mạnh quá rồi...
+• EVE_220_020
+  Nhưng phải rồi, tôi hiểu nỗi đau và nỗi khổ của cậu.
+  Đến giờ, chỉ nghĩ đến thực tại thôi chắc cậu cũng buồn nôn.
+• EVE_220_025
+  Tôi ổn.
+• EVE_220_030
+  Đồ nói dối.
+  Đau đến mức cứ phải bám lấy chai rượu mới chịu nổi.
+• EVE_220_035
+  Tôi đang cố gắng.
+• EVE_220_040
+  Đúng vậy... Tôi nghĩ thế.
+• EVE_220_050
+  Tôi thích cậu khi cậu mạnh mẽ,
+  nhưng tôi ghét thấy cậu gắng gượng quá sức.
+• EVE_220_060
+  Vậy...
+• EVE_220_070
+  Kể cả thứ tôi vừa cho cậu uống,
+  hãy xóa sạch tất cả bằng rượu Địa Ngục.
+• EVE_220_080
+  Nào, cậu. Để rượu Địa Ngục cứu cậu, được không?
+• EVE_230_000
+  Ự… Ư…
+• EVE_230_010
+  Ọeeee…
+• EVE_230_020
+  Ựa…
+• EVE_230_030
+  Không hay rồi. Cậu không còn gì để nôn ra nữa.
+• EVE_230_040
+  Tôi không... đánh được cậu...
+• EVE_230_050
+  Xem ra sức mạnh của quỷ — rượu Địa Ngục —
+  giờ chẳng còn giết nổi hay cứu nổi linh hồn cậu nữa.
+• EVE_240_000
+  Cậu à, linh hồn cậu đã mạnh lên rồi.
+• EVE_240_010
+  Mạnh đến mức chống chọi được nỗi đau của thực tại.
+  Mạnh đến mức rượu Địa Ngục cũng không chuốc say cậu đến chết nổi.
+• EVE_240_020
+  Cậu có thể tiếp tục sống rồi,
+  ngay cả khi không có ai như tôi ở bên.
+• EVE_240_030
+  Không. Không có ai như tôi bên cạnh,
+  cậu có thể sống một cuộc đời khỏe mạnh hơn.
+• EVE_240_040
+  ...
+• EVE_240_050
+  Vận mệnh của cậu thuộc về cậu.
+  Quỷ thần tôn trọng ý chí tự do của con người.
+• EVE_240_060
+  Pandemonium. Địa Ngục của chúng ta.
+• EVE_240_070
+  Cái kết của chúng ta — vận mệnh của chúng ta —
+  sao không cùng định đoạt bằng một ly rượu?
+• EVE_240_CHOICE_CLOSE
+  Đóng cửa Địa Ngục
+• EVE_240_CHOICE_CONTINUE
+  Tiếp tục nâng ly
+• EVE_240_080
+  Anh thực sự chắc chắn với lựa chọn này chứ?
+• EVE_240_CHOICE_YES
+  Tôi chắc chắn.
+• EVE_240_CHOICE_NO
+  Tôi cần suy nghĩ kỹ lại.
+• EVE_END09_000
+  Cậu, tôi biết, tôi...
+• EVE_END09_010
+  Tôi đã muốn tin rằng tôi là người duy nhất
+  có thể cứu cậu.
+• EVE_END10_000
+  Tại sao?
+• EVE_END10_001
+  Anh đã biết rồi.
+• EVE_END10_002
+  Mỗi khi anh nâng ly, linh hồn anh chắc chắn đang ở nơi đây.
+• EVE_END10_003
+  Ngay cả khi đây là Địa Ngục, và người trước mặt anh là một con quỷ.
+• EVE_END10_004
+  Anh tồn tại trong thế giới này.
+• EVE_END10_010
+  Vậy thì, cùng nâng ly chứ?
+• EVE_CHALLENGE_000_000
+  Này cục cưng.
+  Mình tận hưởng từng giây phút khoái lạc trong Địa Ngục của riêng hai ta nhé?
+• EVE_CHALLENGE_000_010
+  Chúng ta là mãi mãi.
+  Bao nhiêu vòng em cũng chơi, miễn là anh thỏa mãn, cục cưng.
+• EVE_CHALLENGE_100_000
+  Ahaha. Chúc mừng, anh yêu.
+  Có vẻ như chúng ta đã vui quá mức rồi.
+• EVE_CHALLENGE_100_010
+  Ngay cả rượu Địa Ngục cũng đã cạn kiệt rồi.
+• EVE_CHALLENGE_100_020
+  Anh có thích Địa Ngục không?
+• EVE_DEMO_END_000
+  Yêu em đến giọt cuối cùng đi.
+
+======================================================================
+[BarTalk] Trò chuyện quầy bar
+======================================================================
+• BAR_TALK_PHASE000_000_000
+  Cục cưng thấy con thỏ nào ở Pandemonium chưa?
+  Cái con thỏ ấy…
+• BAR_TALK_PHASE000_000_010
+  Rốt cuộc nó là cái giống gì nhỉ?
+• BAR_TALK_PHASE000_010_000
+  Những lúc được cụng ly với anh thế này… em vui lắm.
+• BAR_TALK_PHASE000_010_010
+  Câu đó em có nói với ai đâu, anh biết mà.
+  Em đâu phải quỷ rẻ tiền.
+• BAR_TALK_PHASE000_020_000
+  Cục cưng ơi. Cục cưng à. Cục cưng của em.
+• BAR_TALK_PHASE000_020_010
+  Hi hi! Tự dưng em muốn gọi tên anh thôi.
+  Yêêêu anh lắm.
+• BAR_TALK_PHASE000_030_000
+  Cụng ly cũng buồn cười nhỉ? Uống một mình vẫn ngon lành đấy thôi.
+• BAR_TALK_PHASE000_030_010
+  Vậy mà chỉ cần chạm ly một cái, khoảnh khắc ấy ngọt hẳn lên.
+• BAR_TALK_PHASE000_040_000
+  Cục cưng có ghét món rượu nào không?
+• BAR_TALK_PHASE000_040_010
+  Anh ghét gì em cũng muốn biết. Không chỉ điều anh thích đâu.
+• BAR_TALK_PHASE000_050_000
+  Người ta bảo thỉnh thoảng cũng phải cho lá gan nghỉ một hôm, đúng không?
+• BAR_TALK_PHASE000_050_010
+  Nhưng nghỉ mà chẳng có ly nào ngon để nhâm nhi thì nghỉ làm quái gì?
+• BAR_TALK_PHASE000_060_000
+  Rượu Địa Ngục có hợp khẩu vị anh không?
+• BAR_TALK_PHASE000_060_010
+  Tội lỗi ngọt hơn mật mà.
+  Rượu này ủ bằng mấy linh hồn đặc biệt lắm đấy.
+• BAR_TALK_PHASE000_070_000
+  Chăm chỉ, biết điều thì tốt thôi.
+  Mà thả lỏng hay nổi loạn một tí thì đã sao đâu.
+• BAR_TALK_PHASE000_070_010
+  Anh cứ là anh thế này là được rồi.
+• BAR_TALK_PHASE000_080_000
+  Em không muốn anh vào căn phòng phía sau đâu.
+• BAR_TALK_PHASE000_080_010
+  Có vài thứ em không muốn anh thấy. Chúng chẳng còn hợp với em bây giờ nữa.
+• BAR_TALK_PHASE000_090_000
+  Người ta bảo: uống rượu, đừng để rượu uống lại mình…
+• BAR_TALK_PHASE000_090_010
+  Nhưng nếu là em uống cạn anh thì cục cưng đâu có phiền, nhỉ?
+• BAR_TALK_PHASE000_100_000
+  Ai cũng giấu một Địa Ngục be bé trong đầu.
+  Mà Địa Ngục nào cũng có một con quỷ hợp gu.
+• BAR_TALK_PHASE000_100_010
+  Rượu chè, yêu đương,
+  sóng radio… đủ thứ quái quỷ ấy mà.
+• BAR_TALK_PHASE000_110_000
+  Này cục cưng, em vừa ngộ ra cái này.
+• BAR_TALK_PHASE000_110_010
+  Rót rượu thì ly nặng thêm, mà uống vào thì lòng lại nhẹ hẳn.
+  Một bí ẩn lớn của đời người đấy.
+• BAR_TALK_PHASE000_120_000
+  Cục cưng nghe đến "giờ vàng" của quán bar bao giờ chưa?
+• BAR_TALK_PHASE000_120_010
+  Vui một giờ thôi chứ gì? Nhân lên hai tư lần là vui cả ngày!
+• BAR_TALK_PHASE000_130_000
+  Cục cưng ơi! Người ta bảo rượu để nghỉ một lúc thì ngon hơn.
+• BAR_TALK_PHASE000_130_010
+  Vậy nếu em ngủ cho đã, có khi em còn quyến rũ chết người hơn ấy nhỉ?
+• BAR_TALK_PHASE000_140_000
+  Định uống mỗi ngày đúng một ly à?
+• BAR_TALK_PHASE000_140_010
+  Rồi! Đủ chỉ tiêu! Sang ly tiếp theo nào!
+• BAR_TALK_PHASE000_150_000
+  Hú hú hú húúú! Húúú!
+• BAR_TALK_PHASE000_150_010
+  Này cục cưng… rốt cuộc “hú” nghĩa là gì ấy nhỉ?
+• BAR_TALK_PHASE000_160_000
+  Người thẳng tính thì uống rượu không pha, đúng không cục cưng?
+• BAR_TALK_PHASE000_160_010
+  Vậy em nói thẳng luôn nhé! Em yêêêu anh!
+• BAR_TALK_PHASE000_170_000
+  Uống một ly chớp nhoáng thì có bao nhiêu đâu, nhỉ?
+• BAR_TALK_PHASE000_170_010
+  Vậy nếu làm thật nhiều ly chớp nhoáng… cộng lại là rất nhiều! Toán học đấy!
+• BAR_TALK_PHASE000_180_000
+  Cơn vật vã sau say chỉ ập đến vào sáng hôm sau thôi, đúng không cục cưng?
+• BAR_TALK_PHASE000_180_010
+  Vậy mình chỉ cần đừng để hôm nay kết thúc. Hi hi! Cụng ly mãi luôn!
+• BAR_TALK_PHASE000_190_000
+  Câu hỏi trắc nghiệm cho cục cưng đây.
+  Anh thích em? Thích em lắm? Hay yêu em rồi?
+• BAR_TALK_PHASE000_190_010
+  Ồ? Đáp án nào cũng đúng hết à?
+• BAR_TALK_PHASE000_200_000
+  Trong đầu người phàm lúc nào cũng có một thiên thần với một con quỷ đánh nhau, đúng chứ?
+• BAR_TALK_PHASE000_200_010
+  Thiên thần bảo: “Thêm một ly!” Quỷ bảo: “Thêm hai ly!”
+• BAR_TALK_PHASE000_210_000
+  Người ta bảo uống có chừng mực…
+• BAR_TALK_PHASE000_210_010
+  Này cục cưng, mua chừng mực ở đâu thế?
+• BAR_TALK_PHASE000_220_000
+  Cục cưng biết rượu có đúng một điểm yếu không?
+• BAR_TALK_PHASE000_220_010
+  Uống vào phát là hết! Thế là em mạnh hơn rượu rồi!
+• BAR_TALK_PHASE000_230_000
+  Em hô “cụng ly” nhiều đến mức nghe chẳng còn ra nghĩa gì nữa.
+  Giá mà nghĩ được câu nào khác…
+• BAR_TALK_PHASE000_230_010
+  Rim de Lacent! Câu này được không?
+  Ha ha. Thôi, câu đó là của con quỷ khác rồi.
+• BAR_TALK_PHASE000_240_000
+  Nghe bảo whisky có thứ gọi là “phần của thiên thần”.
+• BAR_TALK_PHASE000_240_010
+  Thế còn phần của quỷ thì sao hả?!
+• BAR_TALK_PHASE000_250_000
+  Ngày trước, việc của em là đáp lời cầu nguyện của người phàm.
+• BAR_TALK_PHASE000_250_010
+  Nên anh chưa mở miệng em đã biết anh ước gì rồi, cục cưng à!
+  Anh muốn ở bên em, đúng không?
+• BAR_TALK_PHASE010_000_000
+  Mỗi linh hồn đến Pandemonium
+  đều đang tìm cách thoát khỏi nỗi đau của thực tại.
+• BAR_TALK_PHASE010_000_010
+  Linh hồn anh đẹp thế này, cục cưng à.
+  Thực tại đúng là bất công, nhỉ?
+• BAR_TALK_PHASE010_010_000
+  Họ van xin em cứu giúp. Em chỉ đưa tay ra vì họ muốn thế.
+  Vậy mà thiên hạ cứ nói xấu rượu không thôi.
+• BAR_TALK_PHASE010_010_010
+  Em chỉ làm đúng một việc: đưa cho họ một ly,
+  cho những con người đang tìm kiếm ơn cứu rỗi.
+• BAR_TALK_PHASE010_020_000
+  Em từng muốn những con người cầu nguyện với em sẽ lại mỉm cười vào ngày mai.
+• BAR_TALK_PHASE010_020_010
+  Còn giờ, em chỉ muốn họ mỉm cười, kể cả khi ngày mai không đến. Buồn cười thật, phải không?
+• BAR_TALK_PHASE010_030_000
+  À, cục cưng. Em luôn mơ thấy chúng ta đã chia tay, lặp đi lặp lại.
+• BAR_TALK_PHASE010_030_010
+  Nhưng cuối cùng, chúng ta lại luôn quay về đây để nhấp một ly. Mơ kỳ quái, phải không?
+• BAR_TALK_PHASE010_040_000
+  Ngày trước, những tiếng gọi tên em nghe như lời cầu nguyện.
+• BAR_TALK_PHASE010_040_010
+  Giờ em hơi sợ phải lắng tai nghe xem đó là lời cầu nguyện hay lời nguyền.
+• BAR_TALK_PHASE010_050_000
+  Em chỉ muốn làm ai đó vui lên. Tại sao lại kết thúc như thế này?
+• BAR_TALK_PHASE010_050_010
+  Món gì em trao đi rốt cuộc cũng làm ai đó khổ sở.
+• BAR_TALK_PHASE010_060_000
+  "Thà làm vua ở Địa Ngục còn hơn hầu hạ trên Thiên Đường."
+  Đó là câu nói, nhưng...
+• BAR_TALK_PHASE010_060_010
+  "Thà làm cục cưng của em dưới Địa Ngục còn hơn hầu hạ ngoài đời."
+  Anh thấy đúng không?
+• BAR_TALK_PHASE010_070_000
+  Con người thật ngốc, phải không?
+• BAR_TALK_PHASE010_070_010
+  Họ sẽ vui hơn nếu nâng ly
+  chứ không phải cầu nguyện với một vị thần.
+• BAR_TALK_PHASE010_080_000
+  Anh luôn trông như đang tận hưởng ly rượu của mình, cục cưng.
+• BAR_TALK_PHASE010_080_010
+  Hì hì! Thấy thế em vui lắm.
+  Em muốn chứng minh con quỷ cũng cứu được người ta.
+• BAR_TALK_PHASE010_090_000
+  Đã bao lâu rồi em mới lại cùng ai đó nâng ly,
+  chỉ để tận hưởng sự hiện diện của họ?
+• BAR_TALK_PHASE010_090_010
+  Cảm ơn, cục cưng.
+  Từ ngày trở thành quỷ, em quên mất cảm giác của những lúc như thế này.
+• BAR_TALK_PHASE010_100_000
+  Em rất vui vì anh tồn tại, cục cưng.
+• BAR_TALK_PHASE010_100_010
+  Em chẳng có ngày kỷ niệm nào cả.
+  Hay mình lấy ngày đầu tiên cùng nâng ly làm kỷ niệm nhé?
+• BAR_TALK_PHASE010_110_000
+  Cục cưng ơi, em thích cụng ly.
+  Không, cục cưng à, em MÊ CỤNG LY!
+• BAR_TALK_PHASE010_110_010
+  Ăn mừng! Giải sầu! Giải rượu bằng rượu! Cái gì cũng được, tuốt tuồn tuột!
+  Hử? Anh cũng thế à, cục cưng? Được. Vậy mình “cụng” nào!
+• BAR_TALK_PHASE010_120_000
+  Người đang khổ có muốn ai đó làm ngày mai của họ tươi sáng hơn không?
+• BAR_TALK_PHASE010_120_010
+  Hay họ chỉ muốn quên đi nỗi đau, dù chỉ là một đêm?
+• BAR_TALK_PHASE010_130_000
+  Người ta càng khao khát được tha thứ, lại càng khắt khe với chính mình.
+• BAR_TALK_PHASE010_130_010
+  Dù em cho họ bao nhiêu ly rượu, họ vẫn không thể tha thứ cho chính mình.
+• BAR_TALK_PHASE010_140_000
+  Em vẫn tự nhận mình hiểu con người lắm, cục cưng.
+• BAR_TALK_PHASE010_140_010
+  Nhưng có một điều em mãi chưa hiểu nổi: làm sao họ có thể vui vẻ được.
+• BAR_TALK_PHASE010_150_000
+  Một số con người mặt đỏ bừng khi uống rượu, đúng không, cục cưng?
+• BAR_TALK_PHASE010_150_010
+  Chẳng lẽ cơ thể họ tự hét lên "Mình đang vui lắm đââây!"? Dễ thương thật!
+• BAR_TALK_PHASE010_160_000
+  Khi được ở bên anh yêu, dù không nói một lời nào, em cũng thấy vui vẻ đấy.
+• BAR_TALK_PHASE010_160_010
+  Hử? Em đã nói suốt nãy giờ sao? Em thực sự đã nói thế à?
+• BAR_TALK_PHASE010_170_000
+  Pandemonium có ba bức tranh khá đặc biệt.
+• BAR_TALK_PHASE010_170_010
+  Chúng vẽ mấy thứ khá xấu hổ, nên đừng tìm xem nhé, được không?
+• BAR_TALK_PHASE010_180_000
+  Em có cảm giác ngày trước em là một thứ gì đó vĩ đại hơn nhiều, anh yêu!
+• BAR_TALK_PHASE010_180_010
+  Lớn... lớn... ừ... một thứ cực kỳ lớn lao!
+• BAR_TALK_PHASE020_000_000
+  À, anh yêu, anh không cần phải ép bản thân sống tiếp đâu.
+  Chỉ cần anh có thể chén một ly cùng em là đủ rồi, đúng không?
+• BAR_TALK_PHASE020_000_010
+  Đừng ngại chìm sâu hơn vào tội lỗi cùng nhau, được không?
+• BAR_TALK_PHASE020_010_000
+  Cho đến khi gặp anh, em mới thôi cô đơn.
+• BAR_TALK_PHASE020_010_010
+  Bây giờ đã nếm thử anh rồi,
+  em không thể quay lại cuộc sống cô đơn được nữa.
+• BAR_TALK_PHASE020_020_000
+  Thiên hạ có hay khen anh "giỏi lắm" không, anh yêu?
+• BAR_TALK_PHASE020_020_010
+  Em sẽ nói bất cứ khi nào anh muốn.
+  Em là một con quỷ. Em có thể thấy linh hồn của anh đẹp thế nào.
+• BAR_TALK_PHASE020_030_000
+  Người ta nói mối tình đầu chẳng bao giờ đơm hoa kết trái.
+• BAR_TALK_PHASE020_030_010
+  Anh không thể nói điều đó với một cựu nữ thần sinh sản! Em sẽ khiến nó đơm hoa kết trái. Anh cứ chờ mà xem!
+• BAR_TALK_PHASE020_040_000
+  Mạnh hay yếu, cục cưng, em vẫn yêu anh như nhau.
+• BAR_TALK_PHASE020_040_010
+  Nhưng khi anh mạnh lên, anh có còn yêu em nữa không?
+• BAR_TALK_PHASE020_050_000
+  Anh có sợ em không? Tất nhiên là có. Em là con quỷ.
+• BAR_TALK_PHASE020_050_010
+  Nhưng xin anh tin em, em không làm điều đó vì muốn làm anh sợ.
+• BAR_TALK_PHASE020_060_000
+  Ngay cả khi, một ngày nào đó, anh ngừng yêu em, cục cưng...
+• BAR_TALK_PHASE020_060_010
+  Xin đừng giả vờ như ly rượu hôm nay chưa từng xảy ra.
+• BAR_TALK_PHASE020_070_000
+  Nếu thuốc chống say xe mà trị được cả say rượu thì đáng sợ thật, phải không?
+• BAR_TALK_PHASE020_070_010
+  Thế là sức mạnh của em tiêu tan...
+  Không biết các hiệu thuốc có đang nối nghiệp trừ tà không nhỉ?
+• BAR_TALK_PHASE020_080_000
+  Em muốn cứu anh. Em thực sự muốn.
+• BAR_TALK_PHASE020_080_010
+  Nhưng em không muốn để anh đi. Nên em muốn làm anh hạnh phúc ở nơi này.
+• BAR_TALK_PHASE020_090_000
+  Em mong mọi người đừng gọi nó là "cơn say tồi tệ" nữa. Nghe cứ như rượu là kẻ xấu ấy.
+• BAR_TALK_PHASE020_090_010
+  Cô gái xấu xa duy nhất ở đây là em! Ehehe... Em có thông minh không?
+• BAR_TALK_PHASE020_100_000
+  "Sống" chỉ là từ mà con người nghĩ ra.
+  Điều quan trọng là anh có tồn tại hay không.
+• BAR_TALK_PHASE020_100_010
+  Anh có thể bỏ qua mọi thứ khiến anh đau khổ.
+  Chỉ cần anh tồn tại, với em thì đã đủ rồi.
+• BAR_TALK_PHASE020_110_000
+  Người ta luôn nói tình yêu là thứ mình trao đi, phải không?
+• BAR_TALK_PHASE020_110_010
+  Vậy nên em mới dốc cả tình yêu này vào anh.
+• BAR_TALK_PHASE020_120_000
+  Quỷ dữ tồn tại để thực hiện ước mơ của con người, anh biết chứ.
+• BAR_TALK_PHASE020_120_010
+  Nên em chắc một điều: con người yêu chính sự diệt vong của mình.
+• BAR_TALK_PHASE020_130_000
+  Vàng hay bạc. Anh thích cái nào hơn, cục cưng?
+• BAR_TALK_PHASE020_130_010
+  Em? Em ghét cả hai thứ đó.
+• BAR_TALK_PHASE020_140_000
+  Có những lúc anh lộ vẻ mặt lạ lắm, như thể em chưa từng quen anh.
+• BAR_TALK_PHASE020_140_010
+  Nhưng anh vẫn là chính anh, phải không? Anh là, chứ không phải?
+• BAR_TALK_PHASE030_000_000
+  Anh không thực sự nghĩ rằng anh sẽ lên thiên đàng, phải không, cục cưng?
+• BAR_TALK_PHASE030_000_010
+  Tất nhiên rồi, phải không?
+  Tốt. Vậy em sẽ làm anh vui vẻ ở đây, trong Địa Ngục.
+• BAR_TALK_PHASE030_010_000
+  Anh, và chỉ có anh, mới là người yêu của em.
+• BAR_TALK_PHASE030_010_010
+  Linh hồn của anh chứng minh điều đó.
+  Em là một con quỷ. Em biết rõ linh hồn của anh đẹp đến thế nào.
+• BAR_TALK_PHASE030_020_000
+  Anh có thoát khỏi Địa Ngục thì Địa Ngục cũng đâu biến mất.
+• BAR_TALK_PHASE030_020_010
+  Anh chỉ còn cách sống chung với Địa Ngục. Và với em.
+• BAR_TALK_PHASE030_030_000
+  Người ta nói tình yêu làm người ta mù, đúng không cục cưng?
+• BAR_TALK_PHASE030_030_010
+  Nhưng em nhìn thấy anh rõ ràng lắm.
+  Mà những người khác thì em chẳng thể thấy nổi!
+• BAR_TALK_PHASE030_040_000
+  Em sẽ không bao giờ, bao giờ, bao giờ để anh trừ tà em đâu.
+• BAR_TALK_PHASE030_040_010
+  Anh không thể làm gì mà không có em.
+• BAR_TALK_PHASE030_050_000
+  Em yêu anh nhiều đến mức có thể ăn anh sống cả lên.
+• BAR_TALK_PHASE030_050_010
+  Em nói thật đấy.
+• BAR_TALK_PHASE030_060_000
+  Anh không thể trốn khỏi em, cục cưng.
+• BAR_TALK_PHASE030_060_010
+  Con người nên biết rồi, anh ạ.
+  Anh không thể chạy trốn một con quỷ.
+• BAR_TALK_PHASE030_070_000
+  Được cùng anh nâng một ly, em vui lắm.
+• BAR_TALK_PHASE030_070_010
+  Vậy thì chết sớm đi, để khoảnh khắc này kéo dài mãi mãi. Chết vì em nhé?
+• BAR_TALK_PHASE030_080_000
+  Anh ơi, em muốn tin bất cứ điều gì anh nói.
+• BAR_TALK_PHASE030_080_010
+  Nhưng em chắc là mình đã nghe nhầm phần về việc đóng cửa Địa Ngục, đúng không? Đúng chứ?
+• BAR_TALK_PHASE030_090_000
+  Anh ơi, lâu lâu em chỉ cần anh vui là đủ rồi.
+• BAR_TALK_PHASE030_090_010
+  Vậy thì lâu lâu em vui là đủ cho anh rồi, đúng không?
+  Hahaha! Chúng ta đồng ý rồi! Cùng chết nhé, được không?
+• BAR_TALK_PHASE030_100_000
+  Người ta cứ nói "rơi vào cái ác" như thể đó là điều tồi tệ.
+• BAR_TALK_PHASE030_100_010
+  Nhưng anh đã tìm thấy em ở tận đáy của cú ngã đó, cục cưng...
+  Hì hì! Nghe như thể anh vừa trúng số độc đắc!
+• BAR_TALK_PHASE030_110_000
+  Anh vạch ranh giới của sự ngoại tình ở đâu, cục cưng?
+• BAR_TALK_PHASE030_110_010
+  Nếu anh nhìn chằm chằm vào một ly rượu không phải của em? Hay nếu là ly rượu đang nhìn anh?
+• BAR_TALK_PHASE030_120_000
+  Hôm nay, em sẽ là một con quỷ rộng lượng, cục cưng.
+• BAR_TALK_PHASE030_120_010
+  Anh cứ chạy. Ba bước thôi. Đến bước thứ tư, mình chuyển sang trò đuổi bắt kiểu Địa Ngục.
+• BAR_TALK_CHALLENGE_000_000
+  Anh giỏi làm em tăng ham muốn lắm đó, cục cưng.
+• BAR_TALK_CHALLENGE_000_010
+  Yêu anh chưa đủ. Em không thể ngừng muốn anh yêu lại em.
+• BAR_TALK_CHALLENGE_010_000
+  Thực tại sai bét hết rồi, phải không?
+• BAR_TALK_CHALLENGE_010_010
+  Ngay cả một con quỷ như em cũng thấy được
+  vẻ đẹp của linh hồn anh.
+• BAR_TALK_CHALLENGE_020_000
+  Em muốn biết mọi thứ về anh, cục cưng.
+  Em cá là càng biết lại càng muốn biết thêm.
+• BAR_TALK_CHALLENGE_020_010
+  Đến khi biết hết thì sao? Haha! Thì em sẽ yêu từng chút một.
+• BAR_TALK_CHALLENGE_030_000
+  Em yêu anh có hơi quá đà không, cục cưng? Mà em chẳng muốn pha loãng nó chút nào.
+• BAR_TALK_CHALLENGE_030_010
+  Em muốn anh tận hưởng em nguyên chất.
+• BAR_TALK_CHALLENGE_040_000
+  Anh không cần cố tỏ ra ngầu trước mặt em đâu, anh biết mà.
+• BAR_TALK_CHALLENGE_040_010
+  Mà nếu em vẫn thấy anh ngầu thì đó là chuyện của em.
+• BAR_TALK_CHALLENGE_080_000
+  Người ta nói rượu là thứ thuốc tốt nhất trong trăm loại thuốc...
+• BAR_TALK_CHALLENGE_080_010
+  Vậy nếu em trộn trăm loại rượu khác nhau lại với nhau, liệu có thành loại thuốc mạnh nhất không?
+• BAR_TALK_CHALLENGE_081_000
+  Em rất giỏi chịu rượu đấy.
+• BAR_TALK_CHALLENGE_081_010
+  Em có thể uống hết cả trăm chai trong một đêm. Mỗi giọt cuối cùng đều nằm trong lòng em đây.
+• BAR_TALK_CHALLENGE_082_000
+  Anh biết không, uống rượu khi bụng trống rỗng là rất nguy hiểm đấy.
+• BAR_TALK_CHALLENGE_082_010
+  Lỡ ra chuyện gì thì sao, cục cưng. Uống cho đầy bụng trước đã!
+• BAR_TALK_CHALLENGE_083_000
+  Người ta nói một ly rượu có thể khiến đầu óc quay cuồng, phải không?
+• BAR_TALK_CHALLENGE_083_010
+  Vậy nếu anh quay ngược lại, quay vòng vòng theo hướng khác, liệu có thể cân bằng lại không?
+• BAR_TALK_CHALLENGE_084_000
+  Anh có nghe về "liên kết qua rượu" chưa, cục cưng?
+• BAR_TALK_CHALLENGE_084_010
+  Càng uống nhiều, chúng ta càng thân nhau!
+  Vậy phải uống bao nhiêu ly nữa thì chúng ta mới kết hôn?
+• BAR_TALK_CHALLENGE_085_000
+  Cơn đau đầu sau khi say là món quà từ chính bản thân anh ngày hôm qua...
+• BAR_TALK_CHALLENGE_085_010
+  Gửi lại người gửi! Em muốn hoàn tiền!
+• BAR_TALK_CHALLENGE_086_000
+  Em thấm hút mọi thứ mới mẻ như miếng bọt biển.
+• BAR_TALK_CHALLENGE_086_010
+  Chỉ khi đó là rượu thôi!
+• BAR_TALK_CHALLENGE_087_000
+  Cụng ly! Tụi mình say bét rồi! Cụng thêm ly nữa!
+• BAR_TALK_CHALLENGE_087_010
+  Thắng hay thua, chúng ta vẫn được chúc mừng. Địa Ngục thật là thiên đường!
+• BAR_TALK_CHALLENGE_088_000
+  Tùng tùng cheng! Tùng tùng chèèèng!
+• BAR_TALK_CHALLENGE_088_010
+  Ehehe! Đúng chất lễ hội Địa Ngục chưa?
+• BAR_TALK_CHALLENGE_089_000
+  Em chưa bao giờ say đến mất ý thức cả!
+• BAR_TALK_CHALLENGE_089_010
+  Vì em không bao giờ nhớ mình từng mất ý thức!
+• BAR_TALK_CHALLENGE_090_000
+  Một số người kể lại cùng câu chuyện mãi mãi khi họ say.
+• BAR_TALK_CHALLENGE_090_010
+  Chuyện là, cục cưng, em đã kể lại chuyện này bao nhiêu lần rồi?
+• BAR_TALK_CHALLENGE_091_000
+  Em là người có thể đi thẳng hàng ngay cả khi say.
+• BAR_TALK_CHALLENGE_091_010
+  Tuy nhiên, hướng đi không thể chọn được. Cảm ơn anh đã hiểu.
+• BAR_TALK_CHALLENGE_092_000
+  Chúng ta là một cặp hoàn hảo, đúng không, cục cưng?
+• BAR_TALK_CHALLENGE_092_010
+  Anh là người uống, còn em là người uống. Một phân công lao động hoàn hảo.
+• BAR_TALK_CHALLENGE_093_000
+  Anh yêu! Chắc em hết sức cho tối nay rồi...
+• BAR_TALK_CHALLENGE_093_010
+  Rượu... nó quá ngon rồi... Điều này có thể nghiêm trọng đấy.
+• BAR_TALK_CHALLENGE_094_000
+  Tình yêu của em dành cho anh không có bất kỳ calo nào, anh yêu.
+• BAR_TALK_CHALLENGE_094_010
+  Vậy anh có thể uống bao nhiêu cũng được. Một quầy rượu không giới hạn.
+• BAR_TALK_CHALLENGE_095_000
+  Em rất muốn nhắm thẳng vào tim anh, anh yêu...
+• BAR_TALK_CHALLENGE_095_010
+  Nhưng tim anh ở đâu rồi, nhỉ?
+  Em chỉ biết nơi nào có gan anh.
+• BAR_TALK_CHALLENGE_096_000
+  Người ta nói rượu là chiếc chổi nạm kim cương quét sạch nỗi lo của anh!
+• BAR_TALK_CHALLENGE_096_010
+  Hì hì. Không hiểu ý đó là gì, nhỉ?
+• BAR_TALK_CHALLENGE_097_000
+  Yêu thương và say xỉn... chúng giống nhau một chút, phải không anh?
+• BAR_TALK_CHALLENGE_097_010
+  Em có thể đổ lỗi cho anh cả hai điều đó, anh yêu?
+• BAR_TALK_CHALLENGE_099_000
+  Nếu em gác lại nghề quỷ rượu thì sao nhỉ, anh yêu?
+• BAR_TALK_CHALLENGE_099_010
+  Em sẽ chỉ là một cô gái bình thường sao? Haha... Vậy em có thể xin việc làm vợ anh đấy!
+• BAR_TALK_CHALLENGE_100_000
+  Anh có nghe câu nói "Sống say, chết mơ" chưa?
+• BAR_TALK_CHALLENGE_100_010
+  Rượu, mơ, chết... Hử? Không phải đó là kế hoạch hẹn hò của chúng ta sao?
+• BAR_TALK_CHALLENGE_101_000
+  Femme Femme Femme Femme.
+• BAR_TALK_CHALLENGE_101_010
+  Femme.
+• BAR_TALK_CHALLENGE_103_000
+  Tại sao người ta lại nâng ly cao thế khi chúc mừng, cục cưng?
+• BAR_TALK_CHALLENGE_103_010
+  Ồ, em biết rồi! Họ đang khoe với Thiên Đường đấy! Cao hơn, cao hơn!
+
+======================================================================
+[Bar_Femme] Femme — quầy bar
+======================================================================
+• BAR_F_START000_PHASE000_000
+  Cục cưng ơi, ván vừa rồi phê thật đấy.
+  Lần sau mình lại quậy cho đã nhé…
+• BAR_F_START000_PHASE000_010
+  Em thua rồi… Nhưng với anh, cục cưng à,
+  em vẫn chiều thêm được hiệp nữa… Anh muốn bao nhiêu hiệp em cũng chiều?
+• BAR_F_START000_PHASE000_020
+  Anh lại thắng em rồi, cục cưng.
+  Cứ được xả hết ra thế này, khéo em nghiện mất…
+• BAR_F_START000_PHASE000_030
+  Thua, chết, sa đọa…
+  Miễn có anh bên cạnh, em chẳng bận tâm gì cả, cục cưng à.
+• BAR_F_START000_PHASE000_040
+  Em thua rồi… Nhưng em thề,
+  anh chưa chết thì chuyện này chưa xong đâu…
+• BAR_F_START000_PHASE000_050
+  Em thua. Nhưng đêm còn dài lắm.
+  Mình quậy một đêm cho anh nhớ đến chết nhé…
+• BAR_F_START000_PHASE000_060
+  Uống rượu đến nôn thì sao nào?
+  Hi hi. Lại đến lúc cụng ly thôi chứ sao…
+• BAR_F_START000_PHASE000_070
+  Lần sau em hứa,
+  em sẽ chiều anh tới bến, cục cưng à…
+• BAR_F_START000_PHASE000_080
+  Cục cưng cũng sắp chịu hết nổi rồi phải không?
+  Xả ra cho nhẹ người… nôn hết, cả linh hồn luôn…
+• BAR_F_START000_PHASE000_090
+  Hi hi. Mới khởi động thôi. Nôn xong mới đến đoạn phê.
+  Anh chưa chết thì mình còn uống, cục cưng à…
+• BAR_F_START000_PHASE000_100
+  Nữa… nữa… thêêêm nữa.
+  Em muốn cụng ly với anh đến chết cơ, cục cưng à…
+• BAR_F_START010_PHASE000_000
+  Thèm thêm thì đến tìm em.
+• BAR_F_START010_PHASE000_010
+  Sẵn sàng thì gọi em nhé, cục cưng.
+• BAR_F_START010_PHASE000_020
+  Ồ, nhìn là biết anh vẫn chưa đã, đúng không?
+  Mình uống thêm cho thỏa nào.
+• BAR_F_START010_PHASE000_030
+  Cục cưng ơi, cục cưng à, cục cưng của em.
+  Nhanh lên, em thèm anh… Thèm linh hồn anh.
+• BAR_F_START010_PHASE000_040
+  Nếu tỉnh táo mà chẳng sống nổi,
+  thì cứ nốc cho đến chết đi!
+• BAR_F_START010_PHASE000_050
+  Địa Ngục tử tế hơn hiện thực nhiều. Anh chẳng cần phải sống nữa.
+  Thế nên mau chết đi, cục cưng. Mình cùng sa đọa nào.
+• BAR_F_START010_PHASE000_060
+  Anh chẳng cần phải sống. Chỉ cần tồn tại thôi là đã đáng được thưởng sao vàng rồi.
+  Nào, cùng nhau cụng ly hết lần này đến lần khác trong Địa Ngục.
+• BAR_F_NEXTBATTLE_PHASE000_000
+  Hi hi. Nào, làm tiếp đoạn mình đang dở nhé?
+• BAR_F_NEXTBATTLE_PHASE000_010
+  Muốn rượu Địa Ngục làm anh sướng đến chết không?
+• BAR_F_NEXTBATTLE_PHASE000_020
+  Sẵn sàng cụng ly chưa, cục cưng?
+• BAR_F_NEXTBATTLE_PHASE000_030
+  Cạn ly.
+• BAR_F_NEXTBATTLE_PHASE000_040
+  Uống! Uống! Uốốống!
+• BAR_F_NEXTBATTLE_PHASE000_050
+  Sống hay không sống? Ồ, dĩ nhiên là uống rồi.
+• BAR_F_NEXTBATTLE_PHASE000_060
+  Hi hi. Có hứng làm với em không?
+• BAR_F_NEXTBATTLE_PHASE000_070
+  Cục cưng ơi, em sẽ chuốc anh say bằng rượu Địa Ngục.
+  Say đến chết luôn.
+• BAR_F_NEXTBATTLE_PHASE000_080
+  Nhanh, mình làm luôn đi. Tim đập thình thịch, đầu lâng lâng,
+  em sẽ cho anh kết thúc sung sướng.
+• BAR_F_NEXTBATTLE_PHASE000_090
+  Đi nhà vệ sinh chưa? Cầu nguyện chưa?
+  Sẵn sàng nốc rượu Địa Ngục rồi nôn cả ruột ra chưa?
+• BAR_F_NEXTBATTLE_PHASE000_100
+  Chìa khóa ở bên này.
+• BAR_F_NEXTBATTLE_PHASE000_110
+  Anh sẵn sàng chưa?
+• BAR_F_NEXTBATTLE_PHASE000_115
+  Tôi sẵn sàng rồi
+• BAR_F_NEXTBATTLE_PHASE000_120
+  Được rồi. Mình cùng làm
+  bao nhiêu chuyện tội lỗi nhé…
+• BAR_F_NEXTBATTLE_PHASE000_125
+  Chưa
+• BAR_F_NEXTBATTLE_PHASE000_130
+  Ơ… Bắt em chờ à? Anh ác quá đi…
+• BAR_F_NEXTBATTLE_PHASE000_135
+  Vào phòng
+• BAR_F_NEXTBATTLE_PHASE020_000
+  Cục cưng à… Chìa khóa cửa ở ngay đây…
+
+======================================================================
+[Bar_Souls] Linh hồn quầy bar
+======================================================================
+• SOULS_SPECIAL_SILVER01_000
+  Linh hồn Bạc
+• SOULS_SPECIAL_SILVER01_010
+  Tôi là một phần của anh. Một mảnh tội lỗi anh đã quên.
+  Nếu anh đủ can đảm nuốt tôi, tôi sẽ trao cho anh chìa khóa.
+• SOULS_SPECIAL_SILVER01_020
+  Hãy sám hối, vì Nước Trời đã gần kề.
+• SOULS_SPECIAL_GOLD01_000
+  Linh hồn Vàng
+• SOULS_SPECIAL_GOLD01_010
+  Tôi là một phần của anh. Một mảnh tội lỗi chưa từng được tha thứ.
+  Nếu anh đủ can đảm nuốt tôi, tôi sẽ trao cho anh chìa khóa.
+• SOULS_SPECIAL_GOLD01_020
+  Tội lỗi của anh đã được tha.
+• SOULS_UNIQUE_PRIDE01_000
+  Linh hồn Kiêu ngạo Ⅰ
+• SOULS_UNIQUE_PRIDE01_010
+  Muốn có sức mạnh của ta ư?
+  Hãy thừa nhận tội Kiêu ngạo của ngươi và xưng tội.
+• SOULS_UNIQUE_PRIDE01_020
+  Ngươi, kẻ mang trong mình tội lỗi. Vì lòng kính trọng tội lỗi đó, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_PRIDE02_000
+  Linh hồn Kiêu ngạo Ⅱ
+• SOULS_UNIQUE_PRIDE02_010
+  Muốn có sức mạnh của ta ư?
+  Hãy khoe khoang tội Kiêu ngạo của ngươi rồi xưng tội.
+• SOULS_UNIQUE_PRIDE02_020
+  Ngươi, kẻ chất chồng tội lên tội. Vì lòng kính trọng tội lỗi đó, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_PRIDE03_000
+  Linh hồn Kiêu ngạo Ⅲ
+• SOULS_UNIQUE_PRIDE03_010
+  Muốn có sức mạnh của ta ư?
+  Hãy hãnh diện về tội Kiêu ngạo của ngươi rồi xưng tội.
+• SOULS_UNIQUE_PRIDE03_020
+  Ngươi, kẻ chìm đắm trong tội lỗi. Vì lòng kính trọng tội lỗi đó, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_PRIDE04_000
+  Linh hồn Kiêu ngạo Ⅳ
+• SOULS_UNIQUE_PRIDE04_010
+  Nếu ngươi khao khát sức mạnh của ta,
+  Thú nhận tội Kiêu ngạo – thứ tội lỗi không còn có thể cứu rỗi.
+• SOULS_UNIQUE_PRIDE04_020
+  Ngươi, kẻ lấy tội lỗi làm đức tin. Vì lòng kính trọng tội lỗi đó, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_COMMON_PRIDE05_000
+  Linh hồn Kiêu ngạo Ⅴ
+• SOULS_COMMON_PRIDE05_010
+  Muốn có sức mạnh của ta ư?
+  Hãy xưng tội Kiêu ngạo đã khắc sâu vào linh hồn ngươi.
+• SOULS_COMMON_PRIDE05_020
+  Ngươi, kẻ tôn thờ thói xấu. Vì lòng kính trọng tội lỗi đó, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_SLOTH01_000
+  Linh hồn Lười biếng Ⅰ
+• SOULS_UNIQUE_SLOTH01_010
+  Nếu anh muốn sức mạnh của em…
+  Hãy thừa nhận tội Lười biếng của mình và xưng tội…
+• SOULS_UNIQUE_SLOTH01_020
+  Anh, kẻ mang trong mình tội lỗi. Vì lòng kính trọng tội lỗi đó, em trao linh hồn em cho anh.
+  Hãy uống cạn trong một hơi, nếu anh muốn…
+• SOULS_UNIQUE_SLOTH02_000
+  Linh hồn Lười biếng Ⅱ
+• SOULS_UNIQUE_SLOTH02_010
+  Nếu anh muốn sức mạnh của em…
+  Hãy buông thả mình trong tội Lười biếng rồi xưng tội…
+• SOULS_UNIQUE_SLOTH02_020
+  Anh, kẻ chất chồng tội lên tội. Vì lòng kính trọng tội lỗi đó, em trao linh hồn em cho anh.
+  Hãy uống cạn trong một hơi, nếu anh muốn…
+• SOULS_UNIQUE_SLOTH03_000
+  Linh hồn Lười biếng Ⅲ
+• SOULS_UNIQUE_SLOTH03_010
+  Nếu anh muốn sức mạnh của em…
+  Hãy đắm chìm trong tội Lười biếng rồi xưng tội…
+• SOULS_UNIQUE_SLOTH03_020
+  Anh, kẻ chìm đắm trong tội lỗi. Vì lòng kính trọng tội lỗi đó, em trao linh hồn em cho anh.
+  Hãy uống cạn trong một hơi, nếu anh muốn…
+• SOULS_UNIQUE_SLOTH04_000
+  Linh hồn Lười biếng Ⅳ
+• SOULS_UNIQUE_SLOTH04_010
+  Nếu anh muốn sức mạnh của em…
+  Thú nhận tội Lười biếng – thứ tội lỗi không còn có thể cứu rỗi…
+• SOULS_UNIQUE_SLOTH04_020
+  Anh, kẻ lấy tội lỗi làm đức tin. Vì lòng kính trọng tội lỗi đó, em trao linh hồn em cho anh.
+  Hãy uống cạn trong một hơi, nếu anh muốn…
+• SOULS_COMMON_SLOTH05_000
+  Linh hồn Lười biếng Ⅴ
+• SOULS_COMMON_SLOTH05_010
+  Nếu anh muốn sức mạnh của em…
+  Hãy xưng tội Lười biếng đã khắc sâu vào linh hồn anh…
+• SOULS_COMMON_SLOTH05_020
+  Anh, kẻ tôn thờ tội lỗi. Vì lòng kính trọng tội lỗi đó, em trao linh hồn em cho anh.
+  Hãy uống cạn trong một hơi, nếu anh muốn…
+• SOULS_UNIQUE_LUST01_000
+  Linh hồn Dục vọng Ⅰ
+• SOULS_UNIQUE_LUST01_010
+  Muốn có sức mạnh của em không, cục cưng?
+  Hãy thừa nhận tội Dục vọng của anh rồi xưng tội.
+• SOULS_UNIQUE_LUST01_020
+  Anh, kẻ mang trong mình tội lỗi. Vì tội ấy, em trao linh hồn em cho anh.
+  Nào, uống cạn trong một hơi, được chứ?
+• SOULS_UNIQUE_LUST02_000
+  Linh hồn Dục vọng Ⅱ
+• SOULS_UNIQUE_LUST02_010
+  Muốn có sức mạnh của em không, cục cưng?
+  Hãy thèm khát tội Dục vọng rồi xưng tội.
+• SOULS_UNIQUE_LUST02_020
+  Anh, kẻ chất chồng tội lên tội. Vì tội ấy, em trao linh hồn em cho anh.
+  Nào, uống cạn trong một hơi, được chứ?
+• SOULS_UNIQUE_LUST03_000
+  Linh hồn Dục vọng Ⅲ
+• SOULS_UNIQUE_LUST03_010
+  Muốn có sức mạnh của em không, cục cưng?
+  Hãy chìm ngập trong tội Dục vọng rồi xưng tội.
+• SOULS_UNIQUE_LUST03_020
+  Anh, kẻ chìm đắm trong tội lỗi. Vì tội ấy, em trao linh hồn em cho anh.
+  Nào, uống cạn trong một hơi, được chứ?
+• SOULS_UNIQUE_LUST04_000
+  Linh hồn Dục vọng Ⅳ
+• SOULS_UNIQUE_LUST04_010
+  Muốn có sức mạnh của em không, cục cưng?
+  Thú nhận tội Dục vọng – thứ tội lỗi không còn có thể cứu rỗi.
+• SOULS_UNIQUE_LUST04_020
+  Anh, kẻ lấy tội lỗi làm đức tin. Vì tội ấy, em trao linh hồn em cho anh.
+  Nào, uống cạn trong một hơi, được chứ?
+• SOULS_COMMON_LUST05_000
+  Linh hồn Dục vọng Ⅴ
+• SOULS_COMMON_LUST05_010
+  Muốn có sức mạnh của em không, cục cưng?
+  Hãy xưng tội Dục vọng đã khắc sâu vào linh hồn anh.
+• SOULS_COMMON_LUST05_020
+  Anh, kẻ tôn thờ tội lỗi. Vì tội ấy, em trao linh hồn em cho anh.
+  Nào, uống cạn trong một hơi, được chứ?
+• SOULS_UNIQUE_WRATH01_000
+  Linh hồn Cuồng nộ Ⅰ
+• SOULS_UNIQUE_WRATH01_010
+  Mày muốn sức mạnh của tao?
+  Thì thừa nhận tội Cuồng nộ của mày và xưng tội đi.
+• SOULS_UNIQUE_WRATH01_020
+  Mày, kẻ mang trong mình tội lỗi. Vì tội ấy, tao trao linh hồn tao cho mày.
+  Uống cạn trong một hơi.
+• SOULS_UNIQUE_WRATH02_000
+  Linh hồn Cuồng nộ Ⅱ
+• SOULS_UNIQUE_WRATH02_010
+  Mày muốn sức mạnh của tao?
+  Thì tôn sùng tội Cuồng nộ rồi xưng tội đi.
+• SOULS_UNIQUE_WRATH02_020
+  Mày, kẻ chất chồng tội lên tội. Vì tội ấy, tao trao linh hồn tao cho mày.
+  Uống cạn trong một hơi.
+• SOULS_UNIQUE_WRATH03_000
+  Linh hồn Cuồng nộ Ⅲ
+• SOULS_UNIQUE_WRATH03_010
+  Mày muốn sức mạnh của tao?
+  Thì để tội Cuồng nộ thiêu cháy mày rồi xưng tội đi.
+• SOULS_UNIQUE_WRATH03_020
+  Mày, kẻ cháy rụi trong tội lỗi. Vì tội ấy, tao trao linh hồn tao cho mày.
+  Uống cạn trong một hơi.
+• SOULS_UNIQUE_WRATH04_000
+  Linh hồn Cuồng nộ Ⅳ
+• SOULS_UNIQUE_WRATH04_010
+  Mày muốn sức mạnh của tao?
+  Thì thú nhận tội Cuồng nộ – thứ tội lỗi không còn có thể cứu rỗi.
+• SOULS_UNIQUE_WRATH04_020
+  Mày, kẻ lấy tội lỗi làm đức tin. Vì tội ấy, tao trao linh hồn tao cho mày.
+  Uống cạn trong một hơi.
+• SOULS_COMMON_WRATH05_000
+  Linh hồn Cuồng nộ Ⅴ
+• SOULS_COMMON_WRATH05_010
+  Mày muốn sức mạnh của tao?
+  Thì xưng tội Cuồng nộ đã khắc sâu vào linh hồn mày đi.
+• SOULS_COMMON_WRATH05_020
+  Mày, kẻ tôn thờ tội lỗi. Vì tội ấy, tao trao linh hồn tao cho mày.
+  Uống cạn trong một hơi.
+• SOULS_UNIQUE_GREED01_000
+  Linh hồn Tham lam Ⅰ
+• SOULS_UNIQUE_GREED01_010
+  Nếu ngươi muốn sức mạnh của bọn ta,
+  hãy thừa nhận tội Tham lam của mình và xưng tội.
+• SOULS_UNIQUE_GREED01_020
+  Ngươi, kẻ mang trong mình tội lỗi. Vì lòng kính trọng tội lỗi đó, bọn ta trao linh hồn bọn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_GREED02_000
+  Linh hồn Tham lam Ⅱ
+• SOULS_UNIQUE_GREED02_010
+  Nếu ngươi muốn sức mạnh của bọn ta,
+  hãy thèm thuồng tội Tham lam rồi xưng tội.
+• SOULS_UNIQUE_GREED02_020
+  Ngươi, kẻ chất chồng tội lên tội. Vì lòng kính trọng tội lỗi đó, bọn ta trao linh hồn bọn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_GREED03_000
+  Linh hồn Tham lam Ⅲ
+• SOULS_UNIQUE_GREED03_010
+  Nếu ngươi muốn sức mạnh của bọn ta,
+  hãy nuốt chửng tội Tham lam rồi xưng tội.
+• SOULS_UNIQUE_GREED03_020
+  Ngươi, kẻ nuốt trọn tội lỗi. Vì lòng kính trọng tội lỗi đó, bọn ta trao linh hồn bọn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_GREED04_000
+  Linh hồn Tham lam Ⅳ
+• SOULS_UNIQUE_GREED04_010
+  Nếu ngươi muốn sức mạnh của bọn ta,
+  Thú nhận tội Tham lam – thứ tội lỗi không còn có thể cứu rỗi.
+• SOULS_UNIQUE_GREED04_020
+  Ngươi, kẻ lấy tội lỗi làm đức tin. Vì lòng kính trọng tội lỗi đó, bọn ta trao linh hồn bọn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_COMMON_GREED05_000
+  Linh hồn Tham lam Ⅴ
+• SOULS_COMMON_GREED05_010
+  Nếu ngươi muốn sức mạnh của bọn ta,
+  hãy xưng tội Tham lam đã khắc sâu vào linh hồn ngươi.
+• SOULS_COMMON_GREED05_020
+  Ngươi, kẻ tôn thờ tội lỗi. Vì lòng kính trọng tội lỗi đó, bọn ta trao linh hồn bọn ta cho ngươi.
+  Hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_ENVY01_000
+  Linh hồn Đố kỵ Ⅰ
+• SOULS_UNIQUE_ENVY01_010
+  Nếu anh muốn sức mạnh của tôi,
+  xin hãy thừa nhận tội Đố kỵ của mình và xưng tội.
+• SOULS_UNIQUE_ENVY01_020
+  Anh, kẻ mang trong mình tội lỗi. Vì tội ấy, tôi trao linh hồn mình cho anh.
+  Xin hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_ENVY02_000
+  Linh hồn Đố kỵ Ⅱ
+• SOULS_UNIQUE_ENVY02_010
+  Nếu anh muốn sức mạnh của tôi,
+  xin hãy nuôi dưỡng tội Đố kỵ rồi xưng tội.
+• SOULS_UNIQUE_ENVY02_020
+  Anh, kẻ chất chồng tội lên tội. Vì tội ấy, tôi trao linh hồn mình cho anh.
+  Xin hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_ENVY03_000
+  Linh hồn Đố kỵ Ⅲ
+• SOULS_UNIQUE_ENVY03_010
+  Nếu anh muốn sức mạnh của tôi,
+  xin hãy để tội Đố kỵ giam hãm mình rồi xưng tội.
+• SOULS_UNIQUE_ENVY03_020
+  Anh, kẻ bị tội lỗi giam cầm. Vì tội ấy, tôi trao linh hồn mình cho anh.
+  Xin hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_ENVY04_000
+  Linh hồn Đố kỵ Ⅳ
+• SOULS_UNIQUE_ENVY04_010
+  Nếu anh muốn sức mạnh của tôi,
+  xin hãy xưng tội Đố kỵ — tội ấy đã hết đường chuộc.
+• SOULS_UNIQUE_ENVY04_020
+  Anh, kẻ lấy tội lỗi làm đức tin. Vì tội ấy, tôi trao linh hồn mình cho anh.
+  Xin hãy uống cạn trong một hơi.
+• SOULS_COMMON_ENVY05_000
+  Linh hồn Đố kỵ Ⅴ
+• SOULS_COMMON_ENVY05_010
+  Nếu anh muốn sức mạnh của tôi,
+  xin hãy xưng tội Đố kỵ đã khắc sâu vào linh hồn anh.
+• SOULS_COMMON_ENVY05_020
+  Anh, kẻ tôn thờ tội lỗi. Vì tội ấy, tôi trao linh hồn mình cho anh.
+  Xin hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_GLUTTONY01_000
+  Linh hồn Phàm ăn Ⅰ
+• SOULS_UNIQUE_GLUTTONY01_010
+  Muốn sức mạnh của tôi à, ông bạn?
+  Thì thừa nhận tội Phàm ăn của mình rồi xưng tội đi.
+• SOULS_UNIQUE_GLUTTONY01_020
+  Ông bạn, kẻ mang trong mình tội lỗi. Vì tội ấy, tôi trao linh hồn mình cho ông.
+  Nốc cạn trong một hơi đi.
+• SOULS_UNIQUE_GLUTTONY02_000
+  Linh hồn Phàm ăn Ⅱ
+• SOULS_UNIQUE_GLUTTONY02_010
+  Muốn sức mạnh của tôi à, ông bạn?
+  Thì nhấm nháp tội Phàm ăn rồi xưng tội đi.
+• SOULS_UNIQUE_GLUTTONY02_020
+  Ông bạn, kẻ chất chồng tội lên tội. Vì tội ấy, tôi trao linh hồn mình cho ông.
+  Nốc cạn trong một hơi đi.
+• SOULS_UNIQUE_GLUTTONY03_000
+  Linh hồn Phàm ăn Ⅲ
+• SOULS_UNIQUE_GLUTTONY03_010
+  Muốn sức mạnh của tôi à, ông bạn?
+  Thì ngốn cho đã tội Phàm ăn rồi xưng tội đi.
+• SOULS_UNIQUE_GLUTTONY03_020
+  Ông bạn, kẻ ăn trọn tội lỗi. Vì tội ấy, tôi trao linh hồn mình cho ông.
+  Nốc cạn trong một hơi đi.
+• SOULS_UNIQUE_GLUTTONY04_000
+  Linh hồn Phàm ăn Ⅳ
+• SOULS_UNIQUE_GLUTTONY04_010
+  Muốn sức mạnh của tôi à, ông bạn?
+  Thì xưng tội Phàm ăn — tội ấy đã hết đường chuộc.
+• SOULS_UNIQUE_GLUTTONY04_020
+  Ông bạn, kẻ lấy tội lỗi làm đức tin. Vì tội ấy, tôi trao linh hồn mình cho ông.
+  Nốc cạn trong một hơi đi.
+• SOULS_COMMON_GLUTTONY05_000
+  Linh hồn Phàm ăn Ⅴ
+• SOULS_COMMON_GLUTTONY05_010
+  Muốn sức mạnh của tôi à, ông bạn?
+  Thì xưng tội Phàm ăn đã khắc sâu vào linh hồn ông đi.
+• SOULS_COMMON_GLUTTONY05_020
+  Ông bạn, kẻ tôn thờ tội lỗi. Vì tội ấy, tôi trao linh hồn mình cho ông.
+  Nốc cạn trong một hơi đi.
+• SOULS_UNIQUE_DAREKA01_000
+  Linh hồn Lạc lối Ⅰ
+• SOULS_UNIQUE_DAREKA01_010
+  (Nếu mày muốn sức mạnh,
+  thú nhận tội lỗi đang ngủ quên trong linh hồn mày.)
+• SOULS_UNIQUE_DAREKA01_020
+  (Kẻ mang tội lỗi. Để lấy lại sức mạnh,
+  hãy nuốt trọn linh hồn này trong một hơi.)
+• SOULS_UNIQUE_DAREKA02_000
+  Linh hồn Lạc lối Ⅱ
+• SOULS_UNIQUE_DAREKA02_010
+  (Nếu mày muốn sức mạnh,
+  thú nhận tội lỗi đang gặm nhấm linh hồn mày.)
+• SOULS_UNIQUE_DAREKA02_020
+  (Kẻ bị tội lỗi nguyền rủa. Để lấy lại sức mạnh,
+  hãy nuốt trọn linh hồn này trong một hơi.)
+• SOULS_UNIQUE_DAREKA03_000
+  Linh hồn Lạc lối Ⅲ
+• SOULS_UNIQUE_DAREKA03_010
+  (Nếu mày muốn sức mạnh,
+  thú nhận tội lỗi để chứng minh mày là ai.)
+• SOULS_UNIQUE_DAREKA03_020
+  (Kẻ tồn tại cùng tội lỗi. Để lấy lại sức mạnh,
+  hãy nuốt trọn linh hồn này trong một hơi.)
+• SOULS_COMMON_MISER01_000
+  Linh hồn Keo kiệt
+• SOULS_COMMON_MISER01_010
+  Nếu nhóc muốn sức mạnh của ta,
+  thì thừa nhận nỗi ám ảnh tiền bạc của mình và xưng tội đi.
+• SOULS_COMMON_MISER01_020
+  Nhóc, kẻ bị tiền bạc trói buộc. Vì nỗi ám ảnh đó, ta trao linh hồn ta cho nhóc.
+  Uống cạn trong một hơi, nào.
+• SOULS_COMMON_REJECTION01_000
+  Linh hồn Bất dung
+• SOULS_COMMON_REJECTION01_010
+  Nếu anh tìm kiếm sức mạnh,
+  hãy thừa nhận tội Bất dung và xưng tội.
+• SOULS_COMMON_REJECTION01_020
+  Anh, kẻ khước từ người khác. Vì sự hẹp hòi đó, tôi trao linh hồn tôi cho anh.
+  Hãy uống cạn trong một hơi.
+• SOULS_COMMON_DRUNKARD01_000
+  Linh hồn Bợm nhậu
+• SOULS_COMMON_DRUNKARD01_010
+  Nếu anh... muốn sức mạnh,
+  thì thừa nhận tội chìm trong rượu và xưng tội...
+• SOULS_COMMON_DRUNKARD01_020
+  Anh, kẻ chìm trong rượu. Vì sự yếu đuối đó... em trao linh hồn em cho anh.
+  Uống cạn trong một hơi... Bleeeurgh.
+• SOULS_COMMON_BLESSED01_000
+  Linh hồn Được ban phước
+• SOULS_COMMON_BLESSED01_010
+  Nếu ngươi khao khát sức mạnh của phước lành,
+  xin hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_COMMON_BLESSED01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi.
+  Xin hãy uống cạn phước lành này trong một hơi.
+• SOULS_UNIQUE_CHARITY01_000
+  Linh hồn Từ bi
+• SOULS_UNIQUE_CHARITY01_010
+  Nếu con khao khát sức mạnh của lòng từ bi,
+  hãy sám hối vì những tội lỗi con đã phạm, hỡi đứa trẻ.
+• SOULS_UNIQUE_CHARITY01_020
+  Để tôn vinh lòng ăn năn của con, ta trao linh hồn ta cho con.
+  Hãy uống cạn lòng từ bi này trong một hơi.
+• SOULS_UNIQUE_HOPE01_000
+  Linh hồn Mong mỏi
+• SOULS_UNIQUE_HOPE01_010
+  Nếu ngươi khao khát sức mạnh của hy vọng,
+  hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_UNIQUE_HOPE01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi.
+  Hãy uống cạn hy vọng này trong một hơi.
+• SOULS_UNIQUE_FAITH01_000
+  Linh hồn Trung thành
+• SOULS_UNIQUE_FAITH01_010
+  Nếu ngươi khao khát sức mạnh của lòng tin,
+  hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_UNIQUE_FAITH01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi.
+  Vì lòng tin, hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_PRUDENCE01_000
+  Linh hồn Cẩn trọng
+• SOULS_UNIQUE_PRUDENCE01_010
+  Nếu ngươi khao khát sức mạnh của sự cẩn trọng,
+  hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_UNIQUE_PRUDENCE01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi.
+  Hãy nghĩ kỹ, rồi uống cạn.
+• SOULS_UNIQUE_JUSTICE01_000
+  Linh hồn Công bằng
+• SOULS_UNIQUE_JUSTICE01_010
+  Nếu ngươi khao khát sức mạnh của công lý,
+  hãy sám hối vì những tội lỗi ngươi đã phạm!
+• SOULS_UNIQUE_JUSTICE01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi!
+  Vì công lý, hãy uống cạn trong một hơi!
+• SOULS_UNIQUE_COURAGE01_000
+  Linh hồn Dũng cảm
+• SOULS_UNIQUE_COURAGE01_010
+  Nếu ngươi khao khát sức mạnh của dũng cảm,
+  hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_UNIQUE_COURAGE01_020
+  Để tôn vinh lòng ăn năn của ngươi, ta trao linh hồn ta cho ngươi.
+  Với dũng cảm, hãy uống cạn trong một hơi.
+• SOULS_UNIQUE_ORDER01_000
+  Linh hồn Kiên định
+• SOULS_UNIQUE_ORDER01_010
+  Nếu ngươi khao khát trật tự trong sức mạnh của mình,
+  hãy sám hối vì những tội lỗi ngươi đã phạm.
+• SOULS_UNIQUE_ORDER01_020
+  Để tôn vinh lòng ăn năn của ngươi, linh hồn này được trao cho ngươi.
+  Hãy uống cạn theo đúng trình tự.
+• SOULS_UNIQUE_ICE01_000
+  Linh hồn bị nguyền Ⅰ
+• SOULS_UNIQUE_ICE01_010
+  Hề hề... Nếu anh muốn sống, ngay cả khi phải chối bỏ chính mình,
+  thì hãy thú nhận tội lỗi của sự tồn tại và sám hối...
+• SOULS_UNIQUE_ICE01_020
+  Linh hồn ngốc nghếch, chối bỏ chính mình.
+  Để linh hồn tôi làm ô uế anh...
+• SOULS_UNIQUE_ICE02_000
+  Linh hồn bị nguyền Ⅱ
+• SOULS_UNIQUE_ICE02_010
+  Hề hề... Nếu anh muốn sống, ngay cả khi phải chối bỏ chính mình,
+  thì hãy thú nhận tội lỗi của sự tồn tại và sám hối...
+• SOULS_UNIQUE_ICE02_020
+  Linh hồn ngốc nghếch, chối bỏ chính mình.
+  Để linh hồn tôi chiếm trọn anh...
+• SOULS_UNIQUE_ICE03_000
+  Linh hồn bị nguyền Ⅲ
+• SOULS_UNIQUE_ICE03_010
+  Hề hề... Nếu anh muốn sống, ngay cả khi phải chối bỏ chính mình,
+  thì hãy thú nhận tội lỗi của sự tồn tại và sám hối...
+• SOULS_UNIQUE_ICE03_020
+  Linh hồn ngốc nghếch, chối bỏ chính mình.
+  Để linh hồn tôi nuốt trọn anh...
+
+======================================================================
+[EndingCall] Kết thúc
+======================================================================
+• END_000
+  PERDITION
+• END_000_VOICE
+  Giờ mình bên nhau mãi rồi, nhỉ?
+• END_010
+  LUSSURIA
+• END_010_VOICE
+  Anh say em hơi quá rồi đấy, nhỉ?
+• END_020
+  RIVEDER LE STELLE
+• END_020_VOICE
+  Địa Ngục đang chờ anh.
+• END_030
+  COCYTUS
+• END_030_VOICE
+  Đừng lo. Em sẽ lấp đầy nỗi niềm đó bằng tình yêu của em.
+• END_040
+  CỤC CƯNG ĐÃ CHẾT
+• END_040_VOICE
+  Xin lỗi nhé. Để em lau sàn cho sạch.
+• END_050
+  TỰ Ô UẾ
+• END_050_VOICE
+  Cấm tự lên đỉnh một mình!
+• END_060
+  CHIẾC HỘP PANDORA
+• END_060_VOICE
+  Cứ chết đi rồi quên hết mọi chuyện.
+• END_070
+  NHÌN ĐI, ĐỊA NGỤC Ở TRONG ANH
+• END_070_VOICE
+  Thứ anh cần là Địa Ngục.
+• END_080
+  NỮ THẦN TRỞ LẠI
+• END_080_VOICE
+  Tạm biệt nhé.
+• END_090
+  THIÊN ĐƯỜNG ĐÃ MẤT
+• END_090_VOICE
+  Mình ở bên nhau mãi mãi nhé.
+• END_100
+  NÂNG LY VÌ ĐỊA NGỤC
+• END_100_VOICE
+  Anh đã nếm cạn Địa Ngục chưa?
+• END_HEADING_BAD
+  KẾT XẤU
+• END_HEADING_TRUE_Q
+  KẾT THẬT?
+• END_HEADING_TRUE
+  KẾT THẬT
+• END_HEADING_HAPPY
+  KẾT CÓ HẬU
+
+======================================================================
+[DEMO] Demo
+======================================================================
+• DEMO_LAST_SERIF
+  Yêu em đến giọt cuối cùng đi.
+• DEMO_LAST_HEADLINE
+  CẢM ƠN BẠN ĐÃ CHƠI
+• DEMO_LAST_EXPLANATION
+  Cảm ơn bạn đã chơi bản demo.
+  Câu chuyện dừng ở đây, nhưng bạn vẫn có thể cụng ly với Femme Soule.
+• DEMO_LAST_CHOICE_YES
+  Cụng ly tiếp
+• DEMO_LAST_CHOICE_NO
+  Về lại hiện thực
